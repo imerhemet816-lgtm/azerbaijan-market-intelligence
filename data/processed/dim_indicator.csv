@@ -1,0 +1,86 @@
+indicator_code,indicator_name,indicator_name_az,dataset_code,source_table,unit,measure_type,category
+cards_total,"Number of payment cards, total (end of period)",Ödəniş kartlarının ümumi sayı,card_txn,CBAR Table 4.5,thousand cards,stock,Payment cards
+cards_contactless,of which contactless cards,ö cümlədən təmassız,card_txn,CBAR Table 4.5,thousand cards,stock,Payment cards
+debit_cards_social,Debit cards - social,Debet kartları - Sosial kartlar,card_txn,CBAR Table 4.5,thousand cards,stock,Payment cards
+debit_cards_salary,Debit cards - salary,Debet kartları - Əməkhaqqı kartları,card_txn,CBAR Table 4.5,thousand cards,stock,Payment cards
+debit_cards_other,Debit cards - other,Debet kartları - Digər,card_txn,CBAR Table 4.5,thousand cards,stock,Payment cards
+credit_cards,Credit cards,Kredit kartları,card_txn,CBAR Table 4.5,thousand cards,stock,Payment cards
+txn_all_count,All card transactions - number,Debet və kredit kartları ilə əməliyyatların sayı,card_txn,CBAR Table 4.5,thousand transactions,flow,Cashless payments
+txn_all_value,All card transactions - value,Debet və kredit kartları ilə əməliyyatların həcmi,card_txn,CBAR Table 4.5,million AZN,flow,Cashless payments
+dom_cash_atm_count,Domestic cash withdrawals via ATM - number,Ölkə daxili: nağd pulun çıxarılması - bankomat,card_txn,CBAR Table 4.5,thousand transactions,flow,Cash
+dom_cash_atm_value,Domestic cash withdrawals via ATM - value,Ölkə daxili: nağd pulun çıxarılması - bankomat,card_txn,CBAR Table 4.5,million AZN,flow,Cash
+dom_cash_pos_count,Domestic cash withdrawals via POS - number,Ölkə daxili: nağd pulun çıxarılması - POS,card_txn,CBAR Table 4.5,thousand transactions,flow,Cash
+dom_cash_pos_value,Domestic cash withdrawals via POS - value,Ölkə daxili: nağd pulun çıxarılması - POS,card_txn,CBAR Table 4.5,million AZN,flow,Cash
+dom_noncash_atm_count,Domestic non-cash payments via ATM - number,Ölkə daxili: nağdsız ödənişlər - bankomat,card_txn,CBAR Table 4.5,thousand transactions,flow,Cashless payments
+dom_noncash_atm_value,Domestic non-cash payments via ATM - value,Ölkə daxili: nağdsız ödənişlər - bankomat,card_txn,CBAR Table 4.5,million AZN,flow,Cashless payments
+dom_noncash_pos_count,Domestic non-cash payments via POS - number,Ölkə daxili: nağdsız ödənişlər - POS,card_txn,CBAR Table 4.5,thousand transactions,flow,Cashless payments
+dom_noncash_pos_value,Domestic non-cash payments via POS - value,Ölkə daxili: nağdsız ödənişlər - POS,card_txn,CBAR Table 4.5,million AZN,flow,Cashless payments
+dom_noncash_pos_contactless_count,of which contactless POS - number,o cümlədən təmassız POS,card_txn,CBAR Table 4.5,thousand transactions,flow,Cashless payments
+dom_noncash_pos_contactless_value,of which contactless POS - value,o cümlədən təmassız POS,card_txn,CBAR Table 4.5,million AZN,flow,Cashless payments
+dom_noncash_online_count,"Domestic payments via websites, mobile apps and other e-networks - number","İnternet səhifə, mobil tətbiq və digər elektron şəbəkə",card_txn,CBAR Table 4.5,thousand transactions,flow,Cashless payments
+dom_noncash_online_value,"Domestic payments via websites, mobile apps and other e-networks - value","İnternet səhifə, mobil tətbiq və digər elektron şəbəkə",card_txn,CBAR Table 4.5,million AZN,flow,Cashless payments
+dom_ecom_goods_count,of which e-commerce payment for goods - number,elektron ticarət vasitəsilə malın dəyərinin ödənilməsi,card_txn,CBAR Table 4.5,thousand transactions,flow,E-commerce
+dom_ecom_goods_value,of which e-commerce payment for goods - value,elektron ticarət vasitəsilə malın dəyərinin ödənilməsi,card_txn,CBAR Table 4.5,million AZN,flow,E-commerce
+dom_ecom_services_count,of which e-commerce payment for works/services - number,elektron ticarət vasitəsilə iş və ya xidmətlərin dəyərinin ödənilməsi,card_txn,CBAR Table 4.5,thousand transactions,flow,E-commerce
+dom_ecom_services_value,of which e-commerce payment for works/services - value,elektron ticarət vasitəsilə iş və ya xidmətlərin dəyərinin ödənilməsi,card_txn,CBAR Table 4.5,million AZN,flow,E-commerce
+dom_card_to_card_count,of which transfers to another payment card - number,digər ödəniş kartına vəsaitin köçürülməsi,card_txn,CBAR Table 4.5,thousand transactions,flow,Cashless payments
+dom_card_to_card_value,of which transfers to another payment card - value,digər ödəniş kartına vəsaitin köçürülməsi,card_txn,CBAR Table 4.5,million AZN,flow,Cashless payments
+dom_noncash_selfservice_count,Domestic payments via self-service terminals - number,Özünəxidmət terminalları vasitəsilə,card_txn,CBAR Table 4.5,thousand transactions,flow,Cashless payments
+dom_noncash_selfservice_value,Domestic payments via self-service terminals - value,Özünəxidmət terminalları vasitəsilə,card_txn,CBAR Table 4.5,million AZN,flow,Cashless payments
+abroad_total_count,Transactions outside the country - number,Ölkəxarici əməliyyatlar - cəmi,card_txn,CBAR Table 4.5,thousand transactions,flow,Cashless payments
+abroad_total_value,Transactions outside the country - value,Ölkəxarici əməliyyatlar - cəmi,card_txn,CBAR Table 4.5,million AZN,flow,Cashless payments
+abroad_cash_count,Abroad cash withdrawals - number,Ölkəxarici: nağd pulun çıxarılması,card_txn,CBAR Table 4.5,thousand transactions,flow,Cash
+abroad_cash_value,Abroad cash withdrawals - value,Ölkəxarici: nağd pulun çıxarılması,card_txn,CBAR Table 4.5,million AZN,flow,Cash
+abroad_noncash_count,Abroad non-cash payments - number,Ölkəxarici: nağdsız ödənişlər,card_txn,CBAR Table 4.5,thousand transactions,flow,Cashless payments
+abroad_noncash_value,Abroad non-cash payments - value,Ölkəxarici: nağdsız ödənişlər,card_txn,CBAR Table 4.5,million AZN,flow,Cashless payments
+debit_txn_count,Debit card transactions - number,Debet kartları ilə əməliyyatların sayı,card_txn,CBAR Table 4.5,thousand transactions,flow,Cashless payments
+debit_txn_value,Debit card transactions - value,Debet kartları ilə əməliyyatların həcmi,card_txn,CBAR Table 4.5,million AZN,flow,Cashless payments
+debit_dom_online_count,Debit cards: domestic online/e-network payments - number,"Debet: İnternet, mobil tətbiq",card_txn,CBAR Table 4.5,thousand transactions,flow,Cashless payments
+debit_dom_online_value,Debit cards: domestic online/e-network payments - value,"Debet: İnternet, mobil tətbiq",card_txn,CBAR Table 4.5,million AZN,flow,Cashless payments
+credit_txn_count,Credit card transactions - number,Kredit kartları ilə əməliyyatların sayı,card_txn,CBAR Table 4.5,thousand transactions,flow,Cashless payments
+credit_txn_value,Credit card transactions - value,Kredit kartları ilə əməliyyatların həcmi,card_txn,CBAR Table 4.5,million AZN,flow,Cashless payments
+credit_dom_online_count,Credit cards: domestic online/e-network payments - number,"Kredit: İnternet, mobil tətbiq",card_txn,CBAR Table 4.5,thousand transactions,flow,Cashless payments
+credit_dom_online_value,Credit cards: domestic online/e-network payments - value,"Kredit: İnternet, mobil tətbiq",card_txn,CBAR Table 4.5,million AZN,flow,Cashless payments
+people_per_atm,Population per ATM,Bir terminala düşən əhalinin sayı - Bankomatlar,terminals,CBAR Table 4.6,thousand persons,ratio,Payment infrastructure
+people_per_pos,Population per POS terminal,Bir terminala düşən əhalinin sayı - POS-terminallar,terminals,CBAR Table 4.6,thousand persons,ratio,Payment infrastructure
+people_per_pos_trade,Population per POS terminal in trade and services,o c.: POS-terminallar ticarət və xidmətdə,terminals,CBAR Table 4.6,thousand persons,ratio,Payment infrastructure
+ops_per_1000_cards_count,"Monthly average operations per 1,000 cards - number",1000 ödəniş kartına düşən əməliyyatların orta aylıq sayı,terminals,CBAR Table 4.6,transactions,ratio,Payment infrastructure
+ops_per_1000_cards_value,"Monthly average operations per 1,000 cards - value",1000 ödəniş kartına düşən əməliyyatların orta aylıq həcmi,terminals,CBAR Table 4.6,AZN,ratio,Payment infrastructure
+ops_per_atm_count,Monthly average operations per ATM - number,Bir bankomata düşən əməliyyatların orta aylıq sayı,terminals,CBAR Table 4.6,transactions,ratio,Payment infrastructure
+ops_per_atm_value,Monthly average operations per ATM - value,Bir bankomata düşən əməliyyatların orta aylıq həcmi,terminals,CBAR Table 4.6,AZN,ratio,Payment infrastructure
+avg_atm_txn_value,Average value of one ATM operation,Bankomat üzrə bir əməliyyatın orta həcmi,terminals,CBAR Table 4.6,AZN,ratio,Payment infrastructure
+ops_per_pos_count,Monthly average operations per POS terminal - number,Bir POS-terminala düşən əməliyyatların orta aylıq sayı,terminals,CBAR Table 4.6,transactions,ratio,Payment infrastructure
+ops_per_pos_trade_count,Monthly average operations per trade/service POS - number,o c.: ticarət və xidmətdə - sayı,terminals,CBAR Table 4.6,transactions,ratio,Payment infrastructure
+value_per_pos,Monthly average value per POS terminal,Bir POS-terminala düşən əməliyyatların orta aylıq həcmi,terminals,CBAR Table 4.6,AZN,ratio,Payment infrastructure
+value_per_pos_trade,Monthly average value per trade/service POS,o c.: ticarət və xidmətdə - həcmi,terminals,CBAR Table 4.6,AZN,ratio,Payment infrastructure
+avg_pos_txn_value,Average value of one POS operation,POS-terminallar üzrə bir əməliyyatın orta həcmi,terminals,CBAR Table 4.6,AZN,ratio,Payment infrastructure
+avg_pos_trade_txn_value,Average value of one trade/service POS operation,o c.: ticarət və xidmətdə,terminals,CBAR Table 4.6,AZN,ratio,Payment infrastructure
+customers_total,Number of bank customers (end of period),Bank müştərilərinin sayı,accounts,CBAR Table 4.7,persons,stock,Banking
+customers_individuals,Customers - individuals,fiziki şəxslər,accounts,CBAR Table 4.7,persons,stock,Banking
+customers_entrepreneurs,of which individual entrepreneurs,ondan: sahibkarlıqla məşğul olanlar,accounts,CBAR Table 4.7,persons,stock,Banking
+customers_legal_entities,Customers - legal entities,hüquqi şəxslər,accounts,CBAR Table 4.7,persons,stock,Banking
+accounts_total,Number of customer accounts (end of period),Müştəri hesablarının sayı,accounts,CBAR Table 4.7,accounts,stock,Banking
+accounts_current,Current (transaction) accounts,cari hesablar,accounts,CBAR Table 4.7,accounts,stock,Banking
+accounts_credit,Credit accounts,kredit hesabları,accounts,CBAR Table 4.7,accounts,stock,Banking
+accounts_deposit,Deposit accounts,depozit hesabları,accounts,CBAR Table 4.7,accounts,stock,Banking
+current_acc_individuals,Current accounts - individuals,cari hesablardan: fiziki şəxslər,accounts,CBAR Table 4.7,accounts,stock,Banking
+current_acc_entrepreneurs,Current accounts - individual entrepreneurs,ondan: sahibkarlıqla məşğul olanlar,accounts,CBAR Table 4.7,accounts,stock,Banking
+current_acc_legal,Current accounts - legal entities,hüquqi şəxslər,accounts,CBAR Table 4.7,accounts,stock,Banking
+internet_banking_count,Internet banking operations - number,internet bankçılıq - sayı,accounts,CBAR Table 4.7,thousand transactions,flow,Digital banking
+internet_banking_value,Internet banking operations - value,internet bankçılıq - həcmi,accounts,CBAR Table 4.7,million AZN,flow,Digital banking
+mobile_banking_count,Mobile banking operations - number,mobil bankçılıq - sayı,accounts,CBAR Table 4.7,thousand transactions,flow,Digital banking
+mobile_banking_value,Mobile banking operations - value,mobil bankçılıq - həcmi,accounts,CBAR Table 4.7,million AZN,flow,Digital banking
+emoney_total_count,E-money expenditure transactions - number,Elektron pul vasitəsilə məxaric əməliyyatlarının sayı,emoney,CBAR Table 4.12,thousand transactions,flow,Fintech
+emoney_total_value,E-money expenditure transactions - value,Elektron pul vasitəsilə məxaric əməliyyatlarının həcmi,emoney,CBAR Table 4.12,million AZN,flow,Fintech
+emoney_cash_count,E-money cash withdrawals - number,nağd pulun çıxarılması - sayı,emoney,CBAR Table 4.12,thousand transactions,flow,Fintech
+emoney_cash_value,E-money cash withdrawals - value,nağd pulun çıxarılması - həcmi,emoney,CBAR Table 4.12,million AZN,flow,Fintech
+emoney_terminal_count,E-money non-cash via ATM/POS/kiosk - number,"Bankomatlar, POS-terminal və özünəxidmət terminalları",emoney,CBAR Table 4.12,thousand transactions,flow,Fintech
+emoney_terminal_value,E-money non-cash via ATM/POS/kiosk - value,"Bankomatlar, POS-terminal və özünəxidmət terminalları",emoney,CBAR Table 4.12,million AZN,flow,Fintech
+emoney_online_count,E-money non-cash via web/mobile/e-networks - number,"İnternet səhifə, mobil tətbiq və digər elektron şəbəkə",emoney,CBAR Table 4.12,thousand transactions,flow,Fintech
+emoney_online_value,E-money non-cash via web/mobile/e-networks - value,"İnternet səhifə, mobil tətbiq və digər elektron şəbəkə",emoney,CBAR Table 4.12,million AZN,flow,Fintech
+emoney_ecom_count,of which e-commerce payment for goods/works/services - number,"elektron ticarət vasitəsilə mal, iş və ya xidmətlərin ödənilməsi",emoney,CBAR Table 4.12,thousand transactions,flow,Fintech
+emoney_ecom_value,of which e-commerce payment for goods/works/services - value,"elektron ticarət vasitəsilə mal, iş və ya xidmətlərin ödənilməsi",emoney,CBAR Table 4.12,million AZN,flow,Fintech
+emoney_transfer_count,of which transfers to payment accounts/instruments - number,ödəniş hesablarına və ödəniş alətlərinə vəsaitin köçürülməsi,emoney,CBAR Table 4.12,thousand transactions,flow,Fintech
+emoney_transfer_value,of which transfers to payment accounts/instruments - value,ödəniş hesablarına və ödəniş alətlərinə vəsaitin köçürülməsi,emoney,CBAR Table 4.12,million AZN,flow,Fintech
+emoney_other_count,of which other transactions - number,digər əməliyyatlar,emoney,CBAR Table 4.12,thousand transactions,flow,Fintech
+emoney_other_value,of which other transactions - value,digər əməliyyatlar,emoney,CBAR Table 4.12,million AZN,flow,Fintech
