@@ -1,0 +1,15 @@
+check_id,check,failing,status,detail
+P01-card,"card: continuous monthly index, no duplicates",0,PASS,
+P01-terminals,"terminals: continuous monthly index, no duplicates",0,PASS,
+P01-accounts,"accounts: continuous monthly index, no duplicates",0,PASS,
+P01-emoney,"emoney: continuous monthly index, no duplicates",0,PASS,
+P02,card flows non-negative,0,PASS,
+P03,card value identity within 0.01%,0,PASS,
+P04,online = goods + services + card-to-card (|gap| <= 1 thousand),0,PASS,
+P05,contactless POS <= POS,0,PASS,
+P06,e-money components = total,0,PASS,
+P07,cashless share within 0-100,0,PASS,
+P08,ATM estimates agree within 5% (two derivations),0,PASS,max gap 1.4%
+P09,e-retail share in range and turnover positive,0,PASS,
+P10,2026 not flagged as a complete year,0,PASS,
+P11,no zero-filled e-banking values before 2022,0,PASS,
