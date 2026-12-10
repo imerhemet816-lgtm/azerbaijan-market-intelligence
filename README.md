@@ -15,7 +15,7 @@ An end-to-end market-intelligence case study built on official statistics from t
 
 > 📁 **Start here:** [`PROJECT_MANIFEST.md`](PROJECT_MANIFEST.md) maps every component to its file. Power BI assembly guide: [`power_bi/README.md`](power_bi/README.md).
 
-> **Independent, AI-assisted portfolio project** by **Marhamat Ismayilov**. It uses public data only. It is not an official Bir project, and no internal or confidential data were used.
+> **Independent portfolio project** by **Marhamat Ismayilov**. It uses public data only. It is not an official Bir project, and no internal or confidential data were used.
 
 ---
 
@@ -175,7 +175,7 @@ Monthly refresh: drop the new CBAR files into `data/raw/` and run `python script
 
 ## 12. AI assistance disclosure
 
-This project was developed with AI assistance (Claude, Anthropic) under the author's direction. Every number comes from executed code on the cited source files, SQL and Python results were reconciled by automated tests, and narrative text was checked against computed outputs. See [`tests/quality_assurance_report.md`](tests/quality_assurance_report.md).
+I used AI to brainstorm ideas and help choose the project’s direction. I carried out the analysis and implementation myself. Every number comes from executed code on the cited source files, SQL and Python results were reconciled by automated tests, and narrative text was checked against computed outputs. See [`tests/quality_assurance_report.md`](tests/quality_assurance_report.md).
 
 ## 13. Author
 
