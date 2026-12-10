@@ -1,0 +1,57 @@
+{
+  "name": "AZ Market Intelligence - Fintech Navy",
+  "dataColors": ["#2563EB", "#14B8A6", "#8B5CF6", "#F59E0B", "#38BDF8", "#10B981", "#64748B", "#EF4444", "#0F172A", "#C4B5FD"],
+  "background": "#F8FAFC",
+  "foreground": "#0F172A",
+  "tableAccent": "#2563EB",
+  "good": "#10B981",
+  "neutral": "#F59E0B",
+  "bad": "#EF4444",
+  "maximum": "#0F172A",
+  "center": "#38BDF8",
+  "minimum": "#E0F2FE",
+  "textClasses": {
+    "title": {"fontFace": "Inter, Segoe UI Semibold, Segoe UI", "fontSize": 14, "color": "#0F172A"},
+    "header": {"fontFace": "Inter, Segoe UI Semibold, Segoe UI", "fontSize": 12, "color": "#0F172A"},
+    "label": {"fontFace": "Inter, Segoe UI", "fontSize": 10, "color": "#64748B"},
+    "callout": {"fontFace": "Inter, Segoe UI Semibold, Segoe UI", "fontSize": 28, "color": "#0F172A"}
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{"show": true, "color": {"solid": {"color": "#FFFFFF"}}, "transparency": 0}],
+        "border": [{"show": true, "color": {"solid": {"color": "#E2E8F0"}}, "radius": 10}],
+        "dropShadow": [{"show": true, "preset": "Custom", "color": {"solid": {"color": "#0F172A"}}, "transparency": 92, "shadowBlur": 8, "shadowDistance": 2}],
+        "title": [{"show": true, "fontColor": {"solid": {"color": "#0F172A"}}, "fontSize": 12, "fontFamily": "Segoe UI Semibold", "alignment": "left"}],
+        "subTitle": [{"show": true, "fontColor": {"solid": {"color": "#64748B"}}, "fontSize": 9}],
+        "padding": [{"top": 10, "bottom": 10, "left": 12, "right": 12}],
+        "visualHeader": [{"show": false}]
+      }
+    },
+    "page": {"*": {"background": [{"color": {"solid": {"color": "#F8FAFC"}}, "transparency": 0}]}},
+    "card": {"*": {
+      "labels": [{"color": {"solid": {"color": "#0F172A"}}, "fontSize": 26, "fontFamily": "Segoe UI Semibold"}],
+      "categoryLabels": [{"color": {"solid": {"color": "#64748B"}}, "fontSize": 9}]
+    }},
+    "lineChart": {"*": {
+      "lineStyles": [{"strokeWidth": 3, "lineChartType": "smooth"}],
+      "categoryAxis": [{"gridlineShow": false, "labelColor": {"solid": {"color": "#64748B"}}}],
+      "valueAxis": [{"gridlineColor": {"solid": {"color": "#E2E8F0"}}, "gridlineStyle": "solid", "labelColor": {"solid": {"color": "#64748B"}}}],
+      "legend": [{"show": true, "position": "TopLeft", "labelColor": {"solid": {"color": "#64748B"}}}]
+    }},
+    "clusteredColumnChart": {"*": {
+      "valueAxis": [{"gridlineColor": {"solid": {"color": "#E2E8F0"}}}],
+      "categoryAxis": [{"gridlineShow": false}],
+      "legend": [{"position": "TopLeft"}]
+    }},
+    "slicer": {"*": {
+      "background": [{"show": true, "color": {"solid": {"color": "#FFFFFF"}}}],
+      "items": [{"fontColor": {"solid": {"color": "#0F172A"}}, "fontSize": 10}]
+    }},
+    "tableEx": {"*": {
+      "columnHeaders": [{"fontColor": {"solid": {"color": "#FFFFFF"}}, "backColor": {"solid": {"color": "#0F172A"}}, "fontFamily": "Segoe UI Semibold"}],
+      "values": [{"fontColor": {"solid": {"color": "#1E293B"}}, "backColor": {"solid": {"color": "#FFFFFF"}}, "backColorAlternate": {"solid": {"color": "#F8FAFC"}}}],
+      "grid": [{"gridHorizontalColor": {"solid": {"color": "#E2E8F0"}}, "gridVertical": false}]
+    }}
+  }
+}
