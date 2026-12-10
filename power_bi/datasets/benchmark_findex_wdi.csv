@@ -1,0 +1,49 @@
+country,iso3,year,indicator_code,indicator_name,value_pct,source,source_url
+Azerbaijan,AZE,2011,FX.OWN.TOTL.ZS,Account ownership (% age 15+),14.90,World Bank Global Findex via WDI API,https://api.worldbank.org/v2/country/AZE;GEO;KAZ;TUR/indicator/FX.OWN.TOTL.ZS?format=json
+Azerbaijan,AZE,2014,FX.OWN.TOTL.ZS,Account ownership (% age 15+),29.15,World Bank Global Findex via WDI API,https://api.worldbank.org/v2/country/AZE;GEO;KAZ;TUR/indicator/FX.OWN.TOTL.ZS?format=json
+Azerbaijan,AZE,2017,FX.OWN.TOTL.ZS,Account ownership (% age 15+),28.57,World Bank Global Findex via WDI API,https://api.worldbank.org/v2/country/AZE;GEO;KAZ;TUR/indicator/FX.OWN.TOTL.ZS?format=json
+Azerbaijan,AZE,2022,FX.OWN.TOTL.ZS,Account ownership (% age 15+),46.26,World Bank Global Findex via WDI API,https://api.worldbank.org/v2/country/AZE;GEO;KAZ;TUR/indicator/FX.OWN.TOTL.ZS?format=json
+Azerbaijan,AZE,2024,FX.OWN.TOTL.ZS,Account ownership (% age 15+),56.30,World Bank Global Findex via WDI API,https://api.worldbank.org/v2/country/AZE;GEO;KAZ;TUR/indicator/FX.OWN.TOTL.ZS?format=json
+Georgia,GEO,2011,FX.OWN.TOTL.ZS,Account ownership (% age 15+),32.98,World Bank Global Findex via WDI API,https://api.worldbank.org/v2/country/AZE;GEO;KAZ;TUR/indicator/FX.OWN.TOTL.ZS?format=json
+Georgia,GEO,2014,FX.OWN.TOTL.ZS,Account ownership (% age 15+),39.67,World Bank Global Findex via WDI API,https://api.worldbank.org/v2/country/AZE;GEO;KAZ;TUR/indicator/FX.OWN.TOTL.ZS?format=json
+Georgia,GEO,2017,FX.OWN.TOTL.ZS,Account ownership (% age 15+),61.23,World Bank Global Findex via WDI API,https://api.worldbank.org/v2/country/AZE;GEO;KAZ;TUR/indicator/FX.OWN.TOTL.ZS?format=json
+Georgia,GEO,2021,FX.OWN.TOTL.ZS,Account ownership (% age 15+),70.50,World Bank Global Findex via WDI API,https://api.worldbank.org/v2/country/AZE;GEO;KAZ;TUR/indicator/FX.OWN.TOTL.ZS?format=json
+Georgia,GEO,2024,FX.OWN.TOTL.ZS,Account ownership (% age 15+),78.82,World Bank Global Findex via WDI API,https://api.worldbank.org/v2/country/AZE;GEO;KAZ;TUR/indicator/FX.OWN.TOTL.ZS?format=json
+Kazakhstan,KAZ,2011,FX.OWN.TOTL.ZS,Account ownership (% age 15+),42.11,World Bank Global Findex via WDI API,https://api.worldbank.org/v2/country/AZE;GEO;KAZ;TUR/indicator/FX.OWN.TOTL.ZS?format=json
+Kazakhstan,KAZ,2014,FX.OWN.TOTL.ZS,Account ownership (% age 15+),53.91,World Bank Global Findex via WDI API,https://api.worldbank.org/v2/country/AZE;GEO;KAZ;TUR/indicator/FX.OWN.TOTL.ZS?format=json
+Kazakhstan,KAZ,2017,FX.OWN.TOTL.ZS,Account ownership (% age 15+),58.70,World Bank Global Findex via WDI API,https://api.worldbank.org/v2/country/AZE;GEO;KAZ;TUR/indicator/FX.OWN.TOTL.ZS?format=json
+Kazakhstan,KAZ,2021,FX.OWN.TOTL.ZS,Account ownership (% age 15+),81.11,World Bank Global Findex via WDI API,https://api.worldbank.org/v2/country/AZE;GEO;KAZ;TUR/indicator/FX.OWN.TOTL.ZS?format=json
+Kazakhstan,KAZ,2024,FX.OWN.TOTL.ZS,Account ownership (% age 15+),87.05,World Bank Global Findex via WDI API,https://api.worldbank.org/v2/country/AZE;GEO;KAZ;TUR/indicator/FX.OWN.TOTL.ZS?format=json
+Turkiye,TUR,2011,FX.OWN.TOTL.ZS,Account ownership (% age 15+),57.60,World Bank Global Findex via WDI API,https://api.worldbank.org/v2/country/AZE;GEO;KAZ;TUR/indicator/FX.OWN.TOTL.ZS?format=json
+Turkiye,TUR,2014,FX.OWN.TOTL.ZS,Account ownership (% age 15+),56.68,World Bank Global Findex via WDI API,https://api.worldbank.org/v2/country/AZE;GEO;KAZ;TUR/indicator/FX.OWN.TOTL.ZS?format=json
+Turkiye,TUR,2017,FX.OWN.TOTL.ZS,Account ownership (% age 15+),68.59,World Bank Global Findex via WDI API,https://api.worldbank.org/v2/country/AZE;GEO;KAZ;TUR/indicator/FX.OWN.TOTL.ZS?format=json
+Turkiye,TUR,2021,FX.OWN.TOTL.ZS,Account ownership (% age 15+),74.09,World Bank Global Findex via WDI API,https://api.worldbank.org/v2/country/AZE;GEO;KAZ;TUR/indicator/FX.OWN.TOTL.ZS?format=json
+Turkiye,TUR,2024,FX.OWN.TOTL.ZS,Account ownership (% age 15+),81.55,World Bank Global Findex via WDI API,https://api.worldbank.org/v2/country/AZE;GEO;KAZ;TUR/indicator/FX.OWN.TOTL.ZS?format=json
+Azerbaijan,AZE,2011,fin2.t.d,Owns a debit card (% age 15+),10.01,World Bank Global Findex (source 28) API,https://api.worldbank.org/v2/country/AZE;GEO;KAZ;TUR/indicator/fin2.t.d?source=28&format=json
+Azerbaijan,AZE,2014,fin2.t.d,Owns a debit card (% age 15+),15.66,World Bank Global Findex (source 28) API,https://api.worldbank.org/v2/country/AZE;GEO;KAZ;TUR/indicator/fin2.t.d?source=28&format=json
+Azerbaijan,AZE,2017,fin2.t.d,Owns a debit card (% age 15+),24.62,World Bank Global Findex (source 28) API,https://api.worldbank.org/v2/country/AZE;GEO;KAZ;TUR/indicator/fin2.t.d?source=28&format=json
+Azerbaijan,AZE,2022,fin2.t.d,Owns a debit card (% age 15+),37.50,World Bank Global Findex (source 28) API,https://api.worldbank.org/v2/country/AZE;GEO;KAZ;TUR/indicator/fin2.t.d?source=28&format=json
+Azerbaijan,AZE,2024,fin2.t.d,Owns a debit card (% age 15+),49.28,World Bank Global Findex (source 28) API,https://api.worldbank.org/v2/country/AZE;GEO;KAZ;TUR/indicator/fin2.t.d?source=28&format=json
+Georgia,GEO,2011,fin2.t.d,Owns a debit card (% age 15+),20.23,World Bank Global Findex (source 28) API,https://api.worldbank.org/v2/country/AZE;GEO;KAZ;TUR/indicator/fin2.t.d?source=28&format=json
+Georgia,GEO,2014,fin2.t.d,Owns a debit card (% age 15+),29.64,World Bank Global Findex (source 28) API,https://api.worldbank.org/v2/country/AZE;GEO;KAZ;TUR/indicator/fin2.t.d?source=28&format=json
+Georgia,GEO,2017,fin2.t.d,Owns a debit card (% age 15+),39.90,World Bank Global Findex (source 28) API,https://api.worldbank.org/v2/country/AZE;GEO;KAZ;TUR/indicator/fin2.t.d?source=28&format=json
+Georgia,GEO,2021,fin2.t.d,Owns a debit card (% age 15+),42.28,World Bank Global Findex (source 28) API,https://api.worldbank.org/v2/country/AZE;GEO;KAZ;TUR/indicator/fin2.t.d?source=28&format=json
+Georgia,GEO,2024,fin2.t.d,Owns a debit card (% age 15+),64.46,World Bank Global Findex (source 28) API,https://api.worldbank.org/v2/country/AZE;GEO;KAZ;TUR/indicator/fin2.t.d?source=28&format=json
+Kazakhstan,KAZ,2011,fin2.t.d,Owns a debit card (% age 15+),31.32,World Bank Global Findex (source 28) API,https://api.worldbank.org/v2/country/AZE;GEO;KAZ;TUR/indicator/fin2.t.d?source=28&format=json
+Kazakhstan,KAZ,2014,fin2.t.d,Owns a debit card (% age 15+),32.04,World Bank Global Findex (source 28) API,https://api.worldbank.org/v2/country/AZE;GEO;KAZ;TUR/indicator/fin2.t.d?source=28&format=json
+Kazakhstan,KAZ,2017,fin2.t.d,Owns a debit card (% age 15+),39.72,World Bank Global Findex (source 28) API,https://api.worldbank.org/v2/country/AZE;GEO;KAZ;TUR/indicator/fin2.t.d?source=28&format=json
+Kazakhstan,KAZ,2021,fin2.t.d,Owns a debit card (% age 15+),59.98,World Bank Global Findex (source 28) API,https://api.worldbank.org/v2/country/AZE;GEO;KAZ;TUR/indicator/fin2.t.d?source=28&format=json
+Kazakhstan,KAZ,2024,fin2.t.d,Owns a debit card (% age 15+),67.74,World Bank Global Findex (source 28) API,https://api.worldbank.org/v2/country/AZE;GEO;KAZ;TUR/indicator/fin2.t.d?source=28&format=json
+Turkiye,TUR,2011,fin2.t.d,Owns a debit card (% age 15+),56.64,World Bank Global Findex (source 28) API,https://api.worldbank.org/v2/country/AZE;GEO;KAZ;TUR/indicator/fin2.t.d?source=28&format=json
+Turkiye,TUR,2014,fin2.t.d,Owns a debit card (% age 15+),43.25,World Bank Global Findex (source 28) API,https://api.worldbank.org/v2/country/AZE;GEO;KAZ;TUR/indicator/fin2.t.d?source=28&format=json
+Turkiye,TUR,2017,fin2.t.d,Owns a debit card (% age 15+),62.99,World Bank Global Findex (source 28) API,https://api.worldbank.org/v2/country/AZE;GEO;KAZ;TUR/indicator/fin2.t.d?source=28&format=json
+Turkiye,TUR,2021,fin2.t.d,Owns a debit card (% age 15+),58.87,World Bank Global Findex (source 28) API,https://api.worldbank.org/v2/country/AZE;GEO;KAZ;TUR/indicator/fin2.t.d?source=28&format=json
+Turkiye,TUR,2024,fin2.t.d,Owns a debit card (% age 15+),79.09,World Bank Global Findex (source 28) API,https://api.worldbank.org/v2/country/AZE;GEO;KAZ;TUR/indicator/fin2.t.d?source=28&format=json
+Azerbaijan,AZE,2024,IT.NET.USER.ZS,Individuals using the Internet (% of population),90.44,World Bank WDI (ITU) API,https://api.worldbank.org/v2/country/AZE;GEO;KAZ;TUR/indicator/IT.NET.USER.ZS?format=json
+Georgia,GEO,2024,IT.NET.USER.ZS,Individuals using the Internet (% of population),83.80,World Bank WDI (ITU) API,https://api.worldbank.org/v2/country/AZE;GEO;KAZ;TUR/indicator/IT.NET.USER.ZS?format=json
+Kazakhstan,KAZ,2024,IT.NET.USER.ZS,Individuals using the Internet (% of population),93.39,World Bank WDI (ITU) API,https://api.worldbank.org/v2/country/AZE;GEO;KAZ;TUR/indicator/IT.NET.USER.ZS?format=json
+Turkiye,TUR,2024,IT.NET.USER.ZS,Individuals using the Internet (% of population),87.31,World Bank WDI (ITU) API,https://api.worldbank.org/v2/country/AZE;GEO;KAZ;TUR/indicator/IT.NET.USER.ZS?format=json
+Azerbaijan,AZE,2020,IT.NET.USER.ZS,Individuals using the Internet (% of population),84.60,World Bank WDI (ITU) API,https://api.worldbank.org/v2/country/AZE;GEO;KAZ;TUR/indicator/IT.NET.USER.ZS?format=json
+Georgia,GEO,2020,IT.NET.USER.ZS,Individuals using the Internet (% of population),72.53,World Bank WDI (ITU) API,https://api.worldbank.org/v2/country/AZE;GEO;KAZ;TUR/indicator/IT.NET.USER.ZS?format=json
+Kazakhstan,KAZ,2020,IT.NET.USER.ZS,Individuals using the Internet (% of population),85.94,World Bank WDI (ITU) API,https://api.worldbank.org/v2/country/AZE;GEO;KAZ;TUR/indicator/IT.NET.USER.ZS?format=json
+Turkiye,TUR,2020,IT.NET.USER.ZS,Individuals using the Internet (% of population),77.67,World Bank WDI (ITU) API,https://api.worldbank.org/v2/country/AZE;GEO;KAZ;TUR/indicator/IT.NET.USER.ZS?format=json
