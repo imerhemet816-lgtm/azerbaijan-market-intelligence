@@ -1,0 +1,12 @@
+check_id,check_name,failing_rows,status
+V01,"No missing months inside each indicator series (known: 1 blank source cell, DQ-08)",1,WARN - source issue documented
+V02,Flow indicators are non-negative,0,PASS
+V03,Card value identity: total = domestic components + abroad (relative diff > 0.01%),0,PASS
+V04,Online count identity: online = goods + services + card-to-card (|diff| > 1 thousand),0,PASS
+V05,"Debit + credit transactions = total (count, |diff| > 1 thousand)",0,PASS
+V06,Contactless POS count <= total POS non-cash count,0,PASS
+V07,"Bank customers: individuals + legal entities = total (known source issue DQ-07, all pre-2016)",7,WARN - source issue documented
+V08,E-money value: cash + terminals + online = total (|diff| > 0.01),0,PASS
+V09,E-retail share in valid range and turnover positive,0,PASS
+V10,No orphan fact rows,0,PASS
+V11,People per trade/service POS >= people per POS (known source issue DQ-06),3,WARN - source issue documented
