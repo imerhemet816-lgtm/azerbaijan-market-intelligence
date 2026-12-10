@@ -1,0 +1,14 @@
+digraph W {
+  graph [rankdir=LR, bgcolor="white", fontname="Inter", pad=0.3, nodesep=0.35, ranksep=0.45];
+  node [shape=box, style="rounded,filled", fontname="Inter", fontsize=11, color="#E2E8F0", fillcolor="#FFFFFF", fontcolor="#0F172A", margin="0.18,0.1"];
+  edge [color="#94A3B8", penwidth=1.4];
+  subgraph cluster_s {label="Sources"; fontname="Inter"; fontcolor="#64748B"; color="#E2E8F0"; style=rounded;
+    a [label="CBAR tables\n4.5 / 4.6 / 4.7 / 4.12", fillcolor="#DBEAFE"]; b [label="SSC table 2.64\n(e-retail)", fillcolor="#EDE9FE"];
+    c [label="World Bank\nFindex / WDI", fillcolor="#CCFBF1"]; d [label="Company sites\n& press", fillcolor="#F1F5F9"]; }
+  e [label="Python ETL\naudit, parse, translate,\nvalidate", fillcolor="#0F172A", fontcolor="white", color="#0F172A"];
+  f [label="Clean & processed\nCSV layer\n(star schema)"];
+  g [label="PostgreSQL\n23 queries\n11 validation checks"]; h [label="Python analysis\n7 notebooks, tests,\nforecast, 19 charts"];
+  i [label="Power BI package\nM, DAX, theme,\n6-page layout"];
+  j [label="Report, deck,\nMarket Pulse,\nrecommendations", fillcolor="#D1FAE5"];
+  {a b c d} -> e -> f; f -> g; f -> h; f -> i; g -> j; h -> j; i -> j;
+}

@@ -1,0 +1,45 @@
+digraph ERD {
+  graph [rankdir=LR, bgcolor="white", fontname="Inter", pad=0.4, nodesep=0.5, ranksep=1.1, label=<<FONT POINT-SIZE="20" COLOR="#0F172A"><B>Analytical database (PostgreSQL schema ami): star schema</B></FONT><BR/><FONT POINT-SIZE="12" COLOR="#64748B">Monthly facts, annual facts and survey benchmarks are kept at their native grain</FONT>>, labelloc=t];
+  node [shape=plaintext, fontname="Inter"];
+  edge [color="#64748B", arrowhead=crow, arrowtail=none, penwidth=1.4, fontname="Inter", fontsize=10, fontcolor="#64748B"];
+  dim_date [label=<<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6" COLOR="#E2E8F0">
+   <TR><TD BGCOLOR="#2563EB" ALIGN="LEFT"><FONT COLOR="white"><B>dim_date</B></FONT></TD></TR>
+   <TR><TD ALIGN="LEFT" PORT="pk"><B>PK date_key</B> INT (YYYYMM)</TD></TR>
+   <TR><TD ALIGN="LEFT">month_start DATE UNIQUE</TD></TR><TR><TD ALIGN="LEFT">year, quarter, month</TD></TR>
+   <TR><TD ALIGN="LEFT">month_name, year_month, is_q4</TD></TR></TABLE>>];
+  dim_indicator [label=<<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6" COLOR="#E2E8F0">
+   <TR><TD BGCOLOR="#2563EB" ALIGN="LEFT"><FONT COLOR="white"><B>dim_indicator</B></FONT></TD></TR>
+   <TR><TD ALIGN="LEFT" PORT="pk"><B>PK indicator_code</B> VARCHAR</TD></TR>
+   <TR><TD ALIGN="LEFT">indicator_name / _az</TD></TR><TR><TD ALIGN="LEFT" PORT="fk"><I>FK dataset_code</I></TD></TR>
+   <TR><TD ALIGN="LEFT">unit, measure_type (flow|stock|ratio)</TD></TR><TR><TD ALIGN="LEFT">category</TD></TR></TABLE>>];
+  dim_dataset [label=<<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6" COLOR="#E2E8F0">
+   <TR><TD BGCOLOR="#64748B" ALIGN="LEFT"><FONT COLOR="white"><B>dim_dataset</B></FONT></TD></TR>
+   <TR><TD ALIGN="LEFT" PORT="pk"><B>PK dataset_code</B></TD></TR><TR><TD ALIGN="LEFT">source_table, publisher</TD></TR>
+   <TR><TD ALIGN="LEFT">frequency, source_url</TD></TR></TABLE>>];
+  fact [label=<<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6" COLOR="#E2E8F0">
+   <TR><TD BGCOLOR="#0F172A" ALIGN="LEFT"><FONT COLOR="white"><B>fact_monthly_indicator</B>  (11,816 rows)</FONT></TD></TR>
+   <TR><TD ALIGN="LEFT" PORT="d"><B>PK, FK date_key</B></TD></TR><TR><TD ALIGN="LEFT" PORT="i"><B>PK, FK indicator_code</B></TD></TR>
+   <TR><TD ALIGN="LEFT">value NUMERIC(20,6)</TD></TR></TABLE>>];
+  eret [label=<<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6" COLOR="#E2E8F0">
+   <TR><TD BGCOLOR="#8B5CF6" ALIGN="LEFT"><FONT COLOR="white"><B>fact_eretail_annual</B></FONT></TD></TR>
+   <TR><TD ALIGN="LEFT"><B>PK year</B></TD></TR><TR><TD ALIGN="LEFT">eretail_turnover_th_azn</TD></TR>
+   <TR><TD ALIGN="LEFT">volume_index_pct, share_of_retail_pct</TD></TR></TABLE>>];
+  macro [label=<<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6" COLOR="#E2E8F0">
+   <TR><TD BGCOLOR="#F59E0B" ALIGN="LEFT"><FONT COLOR="white"><B>fact_macro_annual</B></FONT></TD></TR>
+   <TR><TD ALIGN="LEFT"><B>PK year</B></TD></TR><TR><TD ALIGN="LEFT">gdp_nominal_mln_azn, gdp_real_growth_pct</TD></TR>
+   <TR><TD ALIGN="LEFT">cpi_inflation_pct, population, internet_users_pct</TD></TR></TABLE>>];
+  country [label=<<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6" COLOR="#E2E8F0">
+   <TR><TD BGCOLOR="#14B8A6" ALIGN="LEFT"><FONT COLOR="white"><B>dim_country</B></FONT></TD></TR>
+   <TR><TD ALIGN="LEFT" PORT="pk"><B>PK iso3</B></TD></TR><TR><TD ALIGN="LEFT">country_name</TD></TR></TABLE>>];
+  bench [label=<<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6" COLOR="#E2E8F0">
+   <TR><TD BGCOLOR="#14B8A6" ALIGN="LEFT"><FONT COLOR="white"><B>fact_benchmark</B></FONT></TD></TR>
+   <TR><TD ALIGN="LEFT" PORT="fk"><B>PK, FK iso3</B></TD></TR><TR><TD ALIGN="LEFT"><B>PK survey_year, indicator_code</B></TD></TR>
+   <TR><TD ALIGN="LEFT">value_pct, source_url</TD></TR></TABLE>>];
+  view [shape=box, style="rounded,dashed", color="#2563EB", fontcolor="#2563EB", label="VIEW vw_payments_monthly\n(pivot of 25 key indicators)"];
+  dim_date:pk -> fact:d [dir=both, arrowtail=tee, label="1 : *"];
+  dim_indicator:pk -> fact:i [dir=both, arrowtail=tee, label="1 : *"];
+  dim_dataset:pk -> dim_indicator:fk [dir=both, arrowtail=tee, label="1 : *"];
+  country:pk -> bench:fk [dir=both, arrowtail=tee, label="1 : *"];
+  fact -> view [style=dashed, arrowhead=normal, color="#2563EB"];
+  eret -> macro [style=invis];
+}
