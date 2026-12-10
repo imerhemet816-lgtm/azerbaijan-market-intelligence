@@ -1,0 +1,423 @@
+file,field,description,unit,field_type,source_table,derivation
+bank_accounts_ebanking_monthly.csv,date,date,,key/other,,
+bank_accounts_ebanking_monthly.csv,year,Year,year,source,SSC Table 2.64,
+bank_accounts_ebanking_monthly.csv,month,month,,key/other,,
+bank_accounts_ebanking_monthly.csv,customers_total,Number of bank customers (end of period),persons,source,CBAR Table 4.7,
+bank_accounts_ebanking_monthly.csv,customers_individuals,Customers - individuals,persons,source,CBAR Table 4.7,
+bank_accounts_ebanking_monthly.csv,customers_entrepreneurs,of which individual entrepreneurs,persons,source,CBAR Table 4.7,
+bank_accounts_ebanking_monthly.csv,customers_legal_entities,Customers - legal entities,persons,source,CBAR Table 4.7,
+bank_accounts_ebanking_monthly.csv,accounts_total,Number of customer accounts (end of period),accounts,source,CBAR Table 4.7,
+bank_accounts_ebanking_monthly.csv,accounts_current,Current (transaction) accounts,accounts,source,CBAR Table 4.7,
+bank_accounts_ebanking_monthly.csv,accounts_credit,Credit accounts,accounts,source,CBAR Table 4.7,
+bank_accounts_ebanking_monthly.csv,accounts_deposit,Deposit accounts,accounts,source,CBAR Table 4.7,
+bank_accounts_ebanking_monthly.csv,current_acc_individuals,Current accounts - individuals,accounts,source,CBAR Table 4.7,
+bank_accounts_ebanking_monthly.csv,current_acc_entrepreneurs,Current accounts - individual entrepreneurs,accounts,source,CBAR Table 4.7,
+bank_accounts_ebanking_monthly.csv,current_acc_legal,Current accounts - legal entities,accounts,source,CBAR Table 4.7,
+bank_accounts_ebanking_monthly.csv,internet_banking_count,Internet banking operations - number,thousand transactions,source,CBAR Table 4.7,
+bank_accounts_ebanking_monthly.csv,internet_banking_value,Internet banking operations - value,million AZN,source,CBAR Table 4.7,
+bank_accounts_ebanking_monthly.csv,mobile_banking_count,Mobile banking operations - number,thousand transactions,source,CBAR Table 4.7,
+bank_accounts_ebanking_monthly.csv,mobile_banking_value,Mobile banking operations - value,million AZN,source,CBAR Table 4.7,
+card_transactions_monthly.csv,date,date,,key/other,,
+card_transactions_monthly.csv,year,Year,year,source,SSC Table 2.64,
+card_transactions_monthly.csv,month,month,,key/other,,
+card_transactions_monthly.csv,cards_total,"Number of payment cards, total (end of period)",thousand cards,source,CBAR Table 4.5,
+card_transactions_monthly.csv,cards_contactless,of which contactless cards,thousand cards,source,CBAR Table 4.5,
+card_transactions_monthly.csv,debit_cards_social,Debit cards - social,thousand cards,source,CBAR Table 4.5,
+card_transactions_monthly.csv,debit_cards_salary,Debit cards - salary,thousand cards,source,CBAR Table 4.5,
+card_transactions_monthly.csv,debit_cards_other,Debit cards - other,thousand cards,source,CBAR Table 4.5,
+card_transactions_monthly.csv,credit_cards,Credit cards,thousand cards,source,CBAR Table 4.5,
+card_transactions_monthly.csv,txn_all_count,All card transactions - number,thousand transactions,source,CBAR Table 4.5,
+card_transactions_monthly.csv,txn_all_value,All card transactions - value,million AZN,source,CBAR Table 4.5,
+card_transactions_monthly.csv,dom_cash_atm_count,Domestic cash withdrawals via ATM - number,thousand transactions,source,CBAR Table 4.5,
+card_transactions_monthly.csv,dom_cash_atm_value,Domestic cash withdrawals via ATM - value,million AZN,source,CBAR Table 4.5,
+card_transactions_monthly.csv,dom_cash_pos_count,Domestic cash withdrawals via POS - number,thousand transactions,source,CBAR Table 4.5,
+card_transactions_monthly.csv,dom_cash_pos_value,Domestic cash withdrawals via POS - value,million AZN,source,CBAR Table 4.5,
+card_transactions_monthly.csv,dom_noncash_atm_count,Domestic non-cash payments via ATM - number,thousand transactions,source,CBAR Table 4.5,
+card_transactions_monthly.csv,dom_noncash_atm_value,Domestic non-cash payments via ATM - value,million AZN,source,CBAR Table 4.5,
+card_transactions_monthly.csv,dom_noncash_pos_count,Domestic non-cash payments via POS - number,thousand transactions,source,CBAR Table 4.5,
+card_transactions_monthly.csv,dom_noncash_pos_value,Domestic non-cash payments via POS - value,million AZN,source,CBAR Table 4.5,
+card_transactions_monthly.csv,dom_noncash_pos_contactless_count,of which contactless POS - number,thousand transactions,source,CBAR Table 4.5,
+card_transactions_monthly.csv,dom_noncash_pos_contactless_value,of which contactless POS - value,million AZN,source,CBAR Table 4.5,
+card_transactions_monthly.csv,dom_noncash_online_count,"Domestic payments via websites, mobile apps and other e-networks - number",thousand transactions,source,CBAR Table 4.5,
+card_transactions_monthly.csv,dom_noncash_online_value,"Domestic payments via websites, mobile apps and other e-networks - value",million AZN,source,CBAR Table 4.5,
+card_transactions_monthly.csv,dom_ecom_goods_count,of which e-commerce payment for goods - number,thousand transactions,source,CBAR Table 4.5,
+card_transactions_monthly.csv,dom_ecom_goods_value,of which e-commerce payment for goods - value,million AZN,source,CBAR Table 4.5,
+card_transactions_monthly.csv,dom_ecom_services_count,of which e-commerce payment for works/services - number,thousand transactions,source,CBAR Table 4.5,
+card_transactions_monthly.csv,dom_ecom_services_value,of which e-commerce payment for works/services - value,million AZN,source,CBAR Table 4.5,
+card_transactions_monthly.csv,dom_card_to_card_count,of which transfers to another payment card - number,thousand transactions,source,CBAR Table 4.5,
+card_transactions_monthly.csv,dom_card_to_card_value,of which transfers to another payment card - value,million AZN,source,CBAR Table 4.5,
+card_transactions_monthly.csv,dom_noncash_selfservice_count,Domestic payments via self-service terminals - number,thousand transactions,source,CBAR Table 4.5,
+card_transactions_monthly.csv,dom_noncash_selfservice_value,Domestic payments via self-service terminals - value,million AZN,source,CBAR Table 4.5,
+card_transactions_monthly.csv,abroad_total_count,Transactions outside the country - number,thousand transactions,source,CBAR Table 4.5,
+card_transactions_monthly.csv,abroad_total_value,Transactions outside the country - value,million AZN,source,CBAR Table 4.5,
+card_transactions_monthly.csv,abroad_cash_count,Abroad cash withdrawals - number,thousand transactions,source,CBAR Table 4.5,
+card_transactions_monthly.csv,abroad_cash_value,Abroad cash withdrawals - value,million AZN,source,CBAR Table 4.5,
+card_transactions_monthly.csv,abroad_noncash_count,Abroad non-cash payments - number,thousand transactions,source,CBAR Table 4.5,
+card_transactions_monthly.csv,abroad_noncash_value,Abroad non-cash payments - value,million AZN,source,CBAR Table 4.5,
+card_transactions_monthly.csv,debit_txn_count,Debit card transactions - number,thousand transactions,source,CBAR Table 4.5,
+card_transactions_monthly.csv,debit_txn_value,Debit card transactions - value,million AZN,source,CBAR Table 4.5,
+card_transactions_monthly.csv,debit_dom_online_count,Debit cards: domestic online/e-network payments - number,thousand transactions,source,CBAR Table 4.5,
+card_transactions_monthly.csv,debit_dom_online_value,Debit cards: domestic online/e-network payments - value,million AZN,source,CBAR Table 4.5,
+card_transactions_monthly.csv,credit_txn_count,Credit card transactions - number,thousand transactions,source,CBAR Table 4.5,
+card_transactions_monthly.csv,credit_txn_value,Credit card transactions - value,million AZN,source,CBAR Table 4.5,
+card_transactions_monthly.csv,credit_dom_online_count,Credit cards: domestic online/e-network payments - number,thousand transactions,source,CBAR Table 4.5,
+card_transactions_monthly.csv,credit_dom_online_value,Credit cards: domestic online/e-network payments - value,million AZN,source,CBAR Table 4.5,
+cards_terminals_ratios_monthly.csv,date,date,,key/other,,
+cards_terminals_ratios_monthly.csv,year,Year,year,source,SSC Table 2.64,
+cards_terminals_ratios_monthly.csv,month,month,,key/other,,
+cards_terminals_ratios_monthly.csv,people_per_atm,Population per ATM,thousand persons,source,CBAR Table 4.6,
+cards_terminals_ratios_monthly.csv,people_per_pos,Population per POS terminal,thousand persons,source,CBAR Table 4.6,
+cards_terminals_ratios_monthly.csv,people_per_pos_trade,Population per POS terminal in trade and services,thousand persons,source,CBAR Table 4.6,
+cards_terminals_ratios_monthly.csv,ops_per_1000_cards_count,"Monthly average operations per 1,000 cards - number",transactions,source,CBAR Table 4.6,
+cards_terminals_ratios_monthly.csv,ops_per_1000_cards_value,"Monthly average operations per 1,000 cards - value",AZN,source,CBAR Table 4.6,
+cards_terminals_ratios_monthly.csv,ops_per_atm_count,Monthly average operations per ATM - number,transactions,source,CBAR Table 4.6,
+cards_terminals_ratios_monthly.csv,ops_per_atm_value,Monthly average operations per ATM - value,AZN,source,CBAR Table 4.6,
+cards_terminals_ratios_monthly.csv,avg_atm_txn_value,Average value of one ATM operation,AZN,source,CBAR Table 4.6,
+cards_terminals_ratios_monthly.csv,ops_per_pos_count,Monthly average operations per POS terminal - number,transactions,source,CBAR Table 4.6,
+cards_terminals_ratios_monthly.csv,ops_per_pos_trade_count,Monthly average operations per trade/service POS - number,transactions,source,CBAR Table 4.6,
+cards_terminals_ratios_monthly.csv,value_per_pos,Monthly average value per POS terminal,AZN,source,CBAR Table 4.6,
+cards_terminals_ratios_monthly.csv,value_per_pos_trade,Monthly average value per trade/service POS,AZN,source,CBAR Table 4.6,
+cards_terminals_ratios_monthly.csv,avg_pos_txn_value,Average value of one POS operation,AZN,source,CBAR Table 4.6,
+cards_terminals_ratios_monthly.csv,avg_pos_trade_txn_value,Average value of one trade/service POS operation,AZN,source,CBAR Table 4.6,
+electronic_money_monthly.csv,date,date,,key/other,,
+electronic_money_monthly.csv,year,Year,year,source,SSC Table 2.64,
+electronic_money_monthly.csv,month,month,,key/other,,
+electronic_money_monthly.csv,emoney_total_count,E-money expenditure transactions - number,thousand transactions,source,CBAR Table 4.12,
+electronic_money_monthly.csv,emoney_total_value,E-money expenditure transactions - value,million AZN,source,CBAR Table 4.12,
+electronic_money_monthly.csv,emoney_cash_count,E-money cash withdrawals - number,thousand transactions,source,CBAR Table 4.12,
+electronic_money_monthly.csv,emoney_cash_value,E-money cash withdrawals - value,million AZN,source,CBAR Table 4.12,
+electronic_money_monthly.csv,emoney_terminal_count,E-money non-cash via ATM/POS/kiosk - number,thousand transactions,source,CBAR Table 4.12,
+electronic_money_monthly.csv,emoney_terminal_value,E-money non-cash via ATM/POS/kiosk - value,million AZN,source,CBAR Table 4.12,
+electronic_money_monthly.csv,emoney_online_count,E-money non-cash via web/mobile/e-networks - number,thousand transactions,source,CBAR Table 4.12,
+electronic_money_monthly.csv,emoney_online_value,E-money non-cash via web/mobile/e-networks - value,million AZN,source,CBAR Table 4.12,
+electronic_money_monthly.csv,emoney_ecom_count,of which e-commerce payment for goods/works/services - number,thousand transactions,source,CBAR Table 4.12,
+electronic_money_monthly.csv,emoney_ecom_value,of which e-commerce payment for goods/works/services - value,million AZN,source,CBAR Table 4.12,
+electronic_money_monthly.csv,emoney_transfer_count,of which transfers to payment accounts/instruments - number,thousand transactions,source,CBAR Table 4.12,
+electronic_money_monthly.csv,emoney_transfer_value,of which transfers to payment accounts/instruments - value,million AZN,source,CBAR Table 4.12,
+electronic_money_monthly.csv,emoney_other_count,of which other transactions - number,thousand transactions,source,CBAR Table 4.12,
+electronic_money_monthly.csv,emoney_other_value,of which other transactions - value,million AZN,source,CBAR Table 4.12,
+electronic_retail_trade_annual.csv,year,Year,year,source,SSC Table 2.64,
+electronic_retail_trade_annual.csv,eretail_turnover,Electronic retail trade turnover,thousand AZN,source,SSC Table 2.64,
+electronic_retail_trade_annual.csv,eretail_volume_index,Physical volume index vs previous year,percent (prev. year = 100),source,SSC Table 2.64,
+electronic_retail_trade_annual.csv,eretail_share_of_retail,Share in total retail trade turnover,percent,source,SSC Table 2.64,
+analytical_monthly_panel.csv,date,date,,key/other,,
+analytical_monthly_panel.csv,year,Year,year,source,SSC Table 2.64,
+analytical_monthly_panel.csv,month,month,,key/other,,
+analytical_monthly_panel.csv,cards_total,"Number of payment cards, total (end of period)",thousand cards,source,CBAR Table 4.5,
+analytical_monthly_panel.csv,cards_contactless,of which contactless cards,thousand cards,source,CBAR Table 4.5,
+analytical_monthly_panel.csv,debit_cards_social,Debit cards - social,thousand cards,source,CBAR Table 4.5,
+analytical_monthly_panel.csv,debit_cards_salary,Debit cards - salary,thousand cards,source,CBAR Table 4.5,
+analytical_monthly_panel.csv,debit_cards_other,Debit cards - other,thousand cards,source,CBAR Table 4.5,
+analytical_monthly_panel.csv,credit_cards,Credit cards,thousand cards,source,CBAR Table 4.5,
+analytical_monthly_panel.csv,txn_all_count,All card transactions - number,thousand transactions,source,CBAR Table 4.5,
+analytical_monthly_panel.csv,txn_all_value,All card transactions - value,million AZN,source,CBAR Table 4.5,
+analytical_monthly_panel.csv,dom_cash_atm_count,Domestic cash withdrawals via ATM - number,thousand transactions,source,CBAR Table 4.5,
+analytical_monthly_panel.csv,dom_cash_atm_value,Domestic cash withdrawals via ATM - value,million AZN,source,CBAR Table 4.5,
+analytical_monthly_panel.csv,dom_cash_pos_count,Domestic cash withdrawals via POS - number,thousand transactions,source,CBAR Table 4.5,
+analytical_monthly_panel.csv,dom_cash_pos_value,Domestic cash withdrawals via POS - value,million AZN,source,CBAR Table 4.5,
+analytical_monthly_panel.csv,dom_noncash_atm_count,Domestic non-cash payments via ATM - number,thousand transactions,source,CBAR Table 4.5,
+analytical_monthly_panel.csv,dom_noncash_atm_value,Domestic non-cash payments via ATM - value,million AZN,source,CBAR Table 4.5,
+analytical_monthly_panel.csv,dom_noncash_pos_count,Domestic non-cash payments via POS - number,thousand transactions,source,CBAR Table 4.5,
+analytical_monthly_panel.csv,dom_noncash_pos_value,Domestic non-cash payments via POS - value,million AZN,source,CBAR Table 4.5,
+analytical_monthly_panel.csv,dom_noncash_pos_contactless_count,of which contactless POS - number,thousand transactions,source,CBAR Table 4.5,
+analytical_monthly_panel.csv,dom_noncash_pos_contactless_value,of which contactless POS - value,million AZN,source,CBAR Table 4.5,
+analytical_monthly_panel.csv,dom_noncash_online_count,"Domestic payments via websites, mobile apps and other e-networks - number",thousand transactions,source,CBAR Table 4.5,
+analytical_monthly_panel.csv,dom_noncash_online_value,"Domestic payments via websites, mobile apps and other e-networks - value",million AZN,source,CBAR Table 4.5,
+analytical_monthly_panel.csv,dom_ecom_goods_count,of which e-commerce payment for goods - number,thousand transactions,source,CBAR Table 4.5,
+analytical_monthly_panel.csv,dom_ecom_goods_value,of which e-commerce payment for goods - value,million AZN,source,CBAR Table 4.5,
+analytical_monthly_panel.csv,dom_ecom_services_count,of which e-commerce payment for works/services - number,thousand transactions,source,CBAR Table 4.5,
+analytical_monthly_panel.csv,dom_ecom_services_value,of which e-commerce payment for works/services - value,million AZN,source,CBAR Table 4.5,
+analytical_monthly_panel.csv,dom_card_to_card_count,of which transfers to another payment card - number,thousand transactions,source,CBAR Table 4.5,
+analytical_monthly_panel.csv,dom_card_to_card_value,of which transfers to another payment card - value,million AZN,source,CBAR Table 4.5,
+analytical_monthly_panel.csv,dom_noncash_selfservice_count,Domestic payments via self-service terminals - number,thousand transactions,source,CBAR Table 4.5,
+analytical_monthly_panel.csv,dom_noncash_selfservice_value,Domestic payments via self-service terminals - value,million AZN,source,CBAR Table 4.5,
+analytical_monthly_panel.csv,abroad_total_count,Transactions outside the country - number,thousand transactions,source,CBAR Table 4.5,
+analytical_monthly_panel.csv,abroad_total_value,Transactions outside the country - value,million AZN,source,CBAR Table 4.5,
+analytical_monthly_panel.csv,abroad_cash_count,Abroad cash withdrawals - number,thousand transactions,source,CBAR Table 4.5,
+analytical_monthly_panel.csv,abroad_cash_value,Abroad cash withdrawals - value,million AZN,source,CBAR Table 4.5,
+analytical_monthly_panel.csv,abroad_noncash_count,Abroad non-cash payments - number,thousand transactions,source,CBAR Table 4.5,
+analytical_monthly_panel.csv,abroad_noncash_value,Abroad non-cash payments - value,million AZN,source,CBAR Table 4.5,
+analytical_monthly_panel.csv,debit_txn_count,Debit card transactions - number,thousand transactions,source,CBAR Table 4.5,
+analytical_monthly_panel.csv,debit_txn_value,Debit card transactions - value,million AZN,source,CBAR Table 4.5,
+analytical_monthly_panel.csv,debit_dom_online_count,Debit cards: domestic online/e-network payments - number,thousand transactions,source,CBAR Table 4.5,
+analytical_monthly_panel.csv,debit_dom_online_value,Debit cards: domestic online/e-network payments - value,million AZN,source,CBAR Table 4.5,
+analytical_monthly_panel.csv,credit_txn_count,Credit card transactions - number,thousand transactions,source,CBAR Table 4.5,
+analytical_monthly_panel.csv,credit_txn_value,Credit card transactions - value,million AZN,source,CBAR Table 4.5,
+analytical_monthly_panel.csv,credit_dom_online_count,Credit cards: domestic online/e-network payments - number,thousand transactions,source,CBAR Table 4.5,
+analytical_monthly_panel.csv,credit_dom_online_value,Credit cards: domestic online/e-network payments - value,million AZN,source,CBAR Table 4.5,
+analytical_monthly_panel.csv,people_per_atm,Population per ATM,thousand persons,source,CBAR Table 4.6,
+analytical_monthly_panel.csv,people_per_pos,Population per POS terminal,thousand persons,source,CBAR Table 4.6,
+analytical_monthly_panel.csv,people_per_pos_trade,Population per POS terminal in trade and services,thousand persons,source,CBAR Table 4.6,
+analytical_monthly_panel.csv,ops_per_1000_cards_count,"Monthly average operations per 1,000 cards - number",transactions,source,CBAR Table 4.6,
+analytical_monthly_panel.csv,ops_per_1000_cards_value,"Monthly average operations per 1,000 cards - value",AZN,source,CBAR Table 4.6,
+analytical_monthly_panel.csv,ops_per_atm_count,Monthly average operations per ATM - number,transactions,source,CBAR Table 4.6,
+analytical_monthly_panel.csv,ops_per_atm_value,Monthly average operations per ATM - value,AZN,source,CBAR Table 4.6,
+analytical_monthly_panel.csv,avg_atm_txn_value,Average value of one ATM operation,AZN,source,CBAR Table 4.6,
+analytical_monthly_panel.csv,ops_per_pos_count,Monthly average operations per POS terminal - number,transactions,source,CBAR Table 4.6,
+analytical_monthly_panel.csv,ops_per_pos_trade_count,Monthly average operations per trade/service POS - number,transactions,source,CBAR Table 4.6,
+analytical_monthly_panel.csv,value_per_pos,Monthly average value per POS terminal,AZN,source,CBAR Table 4.6,
+analytical_monthly_panel.csv,value_per_pos_trade,Monthly average value per trade/service POS,AZN,source,CBAR Table 4.6,
+analytical_monthly_panel.csv,avg_pos_txn_value,Average value of one POS operation,AZN,source,CBAR Table 4.6,
+analytical_monthly_panel.csv,avg_pos_trade_txn_value,Average value of one trade/service POS operation,AZN,source,CBAR Table 4.6,
+analytical_monthly_panel.csv,customers_total,Number of bank customers (end of period),persons,source,CBAR Table 4.7,
+analytical_monthly_panel.csv,customers_individuals,Customers - individuals,persons,source,CBAR Table 4.7,
+analytical_monthly_panel.csv,customers_entrepreneurs,of which individual entrepreneurs,persons,source,CBAR Table 4.7,
+analytical_monthly_panel.csv,customers_legal_entities,Customers - legal entities,persons,source,CBAR Table 4.7,
+analytical_monthly_panel.csv,accounts_total,Number of customer accounts (end of period),accounts,source,CBAR Table 4.7,
+analytical_monthly_panel.csv,accounts_current,Current (transaction) accounts,accounts,source,CBAR Table 4.7,
+analytical_monthly_panel.csv,accounts_credit,Credit accounts,accounts,source,CBAR Table 4.7,
+analytical_monthly_panel.csv,accounts_deposit,Deposit accounts,accounts,source,CBAR Table 4.7,
+analytical_monthly_panel.csv,current_acc_individuals,Current accounts - individuals,accounts,source,CBAR Table 4.7,
+analytical_monthly_panel.csv,current_acc_entrepreneurs,Current accounts - individual entrepreneurs,accounts,source,CBAR Table 4.7,
+analytical_monthly_panel.csv,current_acc_legal,Current accounts - legal entities,accounts,source,CBAR Table 4.7,
+analytical_monthly_panel.csv,internet_banking_count,Internet banking operations - number,thousand transactions,source,CBAR Table 4.7,
+analytical_monthly_panel.csv,internet_banking_value,Internet banking operations - value,million AZN,source,CBAR Table 4.7,
+analytical_monthly_panel.csv,mobile_banking_count,Mobile banking operations - number,thousand transactions,source,CBAR Table 4.7,
+analytical_monthly_panel.csv,mobile_banking_value,Mobile banking operations - value,million AZN,source,CBAR Table 4.7,
+analytical_monthly_panel.csv,emoney_total_count,E-money expenditure transactions - number,thousand transactions,source,CBAR Table 4.12,
+analytical_monthly_panel.csv,emoney_total_value,E-money expenditure transactions - value,million AZN,source,CBAR Table 4.12,
+analytical_monthly_panel.csv,emoney_cash_count,E-money cash withdrawals - number,thousand transactions,source,CBAR Table 4.12,
+analytical_monthly_panel.csv,emoney_cash_value,E-money cash withdrawals - value,million AZN,source,CBAR Table 4.12,
+analytical_monthly_panel.csv,emoney_terminal_count,E-money non-cash via ATM/POS/kiosk - number,thousand transactions,source,CBAR Table 4.12,
+analytical_monthly_panel.csv,emoney_terminal_value,E-money non-cash via ATM/POS/kiosk - value,million AZN,source,CBAR Table 4.12,
+analytical_monthly_panel.csv,emoney_online_count,E-money non-cash via web/mobile/e-networks - number,thousand transactions,source,CBAR Table 4.12,
+analytical_monthly_panel.csv,emoney_online_value,E-money non-cash via web/mobile/e-networks - value,million AZN,source,CBAR Table 4.12,
+analytical_monthly_panel.csv,emoney_ecom_count,of which e-commerce payment for goods/works/services - number,thousand transactions,source,CBAR Table 4.12,
+analytical_monthly_panel.csv,emoney_ecom_value,of which e-commerce payment for goods/works/services - value,million AZN,source,CBAR Table 4.12,
+analytical_monthly_panel.csv,emoney_transfer_count,of which transfers to payment accounts/instruments - number,thousand transactions,source,CBAR Table 4.12,
+analytical_monthly_panel.csv,emoney_transfer_value,of which transfers to payment accounts/instruments - value,million AZN,source,CBAR Table 4.12,
+analytical_monthly_panel.csv,emoney_other_count,of which other transactions - number,thousand transactions,source,CBAR Table 4.12,
+analytical_monthly_panel.csv,emoney_other_value,of which other transactions - value,million AZN,source,CBAR Table 4.12,
+analytical_monthly_panel.csv,card_cash_value,Domestic card cash withdrawals (ATM + POS),million AZN,derived,,dom_cash_atm_value + dom_cash_pos_value
+analytical_monthly_panel.csv,card_cash_count,Domestic card cash withdrawal operations,thousand transactions,derived,,dom_cash_atm_count + dom_cash_pos_count
+analytical_monthly_panel.csv,card_noncash_value,Domestic non-cash card payments,million AZN,derived,,dom_noncash_atm + dom_noncash_pos + dom_noncash_online + dom_noncash_selfservice (values)
+analytical_monthly_panel.csv,card_noncash_count,Domestic non-cash card operations,thousand transactions,derived,,same components as card_noncash_value (counts)
+analytical_monthly_panel.csv,cashless_share_value_pct,Cashless share of domestic card value,percent,derived,,100 * card_noncash_value / (card_noncash_value + card_cash_value)
+analytical_monthly_panel.csv,cashless_share_count_pct,Cashless share of domestic card operations,percent,derived,,100 * card_noncash_count / (card_noncash_count + card_cash_count)
+analytical_monthly_panel.csv,card_purchase_value,Card purchases excluding P2P transfers (from 2022),million AZN,derived,,noncash ATM + POS + e-com goods + e-com services + self-service
+analytical_monthly_panel.csv,card_purchase_count,Card purchase operations excluding P2P (from 2022),thousand transactions,derived,,"as card_purchase_value, counts"
+analytical_monthly_panel.csv,purchase_to_cash_ratio_value,Card purchases per AZN of cash withdrawn,ratio,derived,,card_purchase_value / card_cash_value
+analytical_monthly_panel.csv,pos_payment_to_cash_ratio_value,POS payments per AZN of cash withdrawn,ratio,derived,,dom_noncash_pos_value / card_cash_value
+analytical_monthly_panel.csv,p2p_share_of_noncash_value_pct,Card-to-card transfers share of non-cash value,percent,derived,,100 * dom_card_to_card_value / card_noncash_value
+analytical_monthly_panel.csv,card_ecom_value,"Card e-commerce payments (goods + services, from 2022)",million AZN,derived,,dom_ecom_goods_value + dom_ecom_services_value
+analytical_monthly_panel.csv,card_ecom_count,Card e-commerce operations (from 2022),thousand transactions,derived,,dom_ecom_goods_count + dom_ecom_services_count
+analytical_monthly_panel.csv,contactless_share_pos_count_pct,Contactless share of POS payments,percent,derived,,100 * dom_noncash_pos_contactless_count / dom_noncash_pos_count
+analytical_monthly_panel.csv,contactless_card_share_pct,Contactless share of the card base,percent,derived,,100 * cards_contactless / cards_total
+analytical_monthly_panel.csv,avg_cash_withdrawal_azn,Average cash withdrawal,AZN,derived,,1000 * card_cash_value / card_cash_count
+analytical_monthly_panel.csv,avg_pos_payment_azn,Average POS payment,AZN,derived,,1000 * dom_noncash_pos_value / dom_noncash_pos_count
+analytical_monthly_panel.csv,avg_ecom_payment_azn,Average card e-commerce payment,AZN,derived,,1000 * card_ecom_value / card_ecom_count
+analytical_monthly_panel.csv,population_est,"Population, monthly interpolation of WB mid-year values (ESTIMATE)",persons,derived,,linear interpolation of SP.POP.TOTL; held flat after 2025
+analytical_monthly_panel.csv,atm_count_est_ops,"ATM count, transaction-based ESTIMATE",terminals,derived,,(dom_cash_atm_count + dom_noncash_atm_count) * 1000 / ops_per_atm_count
+analytical_monthly_panel.csv,pos_count_est_ops,"POS count, transaction-based ESTIMATE",terminals,derived,,(dom_cash_pos_count + dom_noncash_pos_count) * 1000 / ops_per_pos_count
+analytical_monthly_panel.csv,atm_count_est_pop,"ATM count, population-based ESTIMATE",terminals,derived,,population_est / (people_per_atm * 1000)
+analytical_monthly_panel.csv,pos_count_est_pop,"POS count, population-based ESTIMATE",terminals,derived,,population_est / (people_per_pos * 1000)
+analytical_monthly_panel.csv,atm_per_100k,"ATMs per 100,000 people",terminals,derived,,100 / people_per_atm
+analytical_monthly_panel.csv,pos_per_10k,"POS terminals per 10,000 people",terminals,derived,,10 / people_per_pos
+analytical_monthly_panel.csv,cards_per_capita,Payment cards per person,cards,derived,,cards_total * 1000 / population_est
+analytical_monthly_panel.csv,credit_card_share_pct,Credit cards share of card base,percent,derived,,100 * credit_cards / cards_total
+analytical_monthly_panel.csv,accounts_per_customer,Customer accounts per bank customer,ratio,derived,,accounts_total / customers_total
+analytical_monthly_panel.csv,ebanking_value,Internet + mobile banking value,million AZN,derived,,internet_banking_value + mobile_banking_value
+analytical_monthly_panel.csv,ebanking_count,Internet + mobile banking operations,thousand transactions,derived,,internet_banking_count + mobile_banking_count
+analytical_monthly_panel.csv,mobile_share_ebanking_count_pct,Mobile share of e-banking operations,percent,derived,,100 * mobile_banking_count / ebanking_count
+analytical_monthly_panel.csv,mobile_share_ebanking_value_pct,Mobile share of e-banking value,percent,derived,,100 * mobile_banking_value / ebanking_value
+analytical_monthly_panel.csv,avg_mobile_txn_azn,Average mobile banking operation,AZN,derived,,1000 * mobile_banking_value / mobile_banking_count
+analytical_monthly_panel.csv,avg_internet_txn_azn,Average internet banking operation,AZN,derived,,1000 * internet_banking_value / internet_banking_count
+analytical_monthly_panel.csv,emoney_ecom_share_value_pct,E-commerce share of e-money spending,percent,derived,,100 * emoney_ecom_value / emoney_total_value
+analytical_monthly_panel.csv,emoney_transfer_share_value_pct,Transfer share of e-money spending,percent,derived,,100 * emoney_transfer_value / emoney_total_value
+analytical_monthly_panel.csv,txn_all_value_mom_pct,txn_all_value: month-over-month % change,percent,derived,,month-over-month % change of txn_all_value
+analytical_monthly_panel.csv,txn_all_value_yoy_pct,txn_all_value: year-over-year % change,percent,derived,,year-over-year % change of txn_all_value
+analytical_monthly_panel.csv,txn_all_value_roll3,txn_all_value: 3-month rolling mean,as base,derived,,3-month rolling mean of txn_all_value
+analytical_monthly_panel.csv,card_noncash_value_mom_pct,card_noncash_value: month-over-month % change,percent,derived,,month-over-month % change of card_noncash_value
+analytical_monthly_panel.csv,card_noncash_value_yoy_pct,card_noncash_value: year-over-year % change,percent,derived,,year-over-year % change of card_noncash_value
+analytical_monthly_panel.csv,card_noncash_value_roll3,card_noncash_value: 3-month rolling mean,as base,derived,,3-month rolling mean of card_noncash_value
+analytical_monthly_panel.csv,card_cash_value_mom_pct,card_cash_value: month-over-month % change,percent,derived,,month-over-month % change of card_cash_value
+analytical_monthly_panel.csv,card_cash_value_yoy_pct,card_cash_value: year-over-year % change,percent,derived,,year-over-year % change of card_cash_value
+analytical_monthly_panel.csv,card_cash_value_roll3,card_cash_value: 3-month rolling mean,as base,derived,,3-month rolling mean of card_cash_value
+analytical_monthly_panel.csv,dom_noncash_pos_value_mom_pct,dom_noncash_pos_value: month-over-month % change,percent,derived,,month-over-month % change of dom_noncash_pos_value
+analytical_monthly_panel.csv,dom_noncash_pos_value_yoy_pct,dom_noncash_pos_value: year-over-year % change,percent,derived,,year-over-year % change of dom_noncash_pos_value
+analytical_monthly_panel.csv,dom_noncash_pos_value_roll3,dom_noncash_pos_value: 3-month rolling mean,as base,derived,,3-month rolling mean of dom_noncash_pos_value
+analytical_monthly_panel.csv,dom_noncash_online_value_mom_pct,dom_noncash_online_value: month-over-month % change,percent,derived,,month-over-month % change of dom_noncash_online_value
+analytical_monthly_panel.csv,dom_noncash_online_value_yoy_pct,dom_noncash_online_value: year-over-year % change,percent,derived,,year-over-year % change of dom_noncash_online_value
+analytical_monthly_panel.csv,dom_noncash_online_value_roll3,dom_noncash_online_value: 3-month rolling mean,as base,derived,,3-month rolling mean of dom_noncash_online_value
+analytical_monthly_panel.csv,card_ecom_value_mom_pct,card_ecom_value: month-over-month % change,percent,derived,,month-over-month % change of card_ecom_value
+analytical_monthly_panel.csv,card_ecom_value_yoy_pct,card_ecom_value: year-over-year % change,percent,derived,,year-over-year % change of card_ecom_value
+analytical_monthly_panel.csv,card_ecom_value_roll3,card_ecom_value: 3-month rolling mean,as base,derived,,3-month rolling mean of card_ecom_value
+analytical_monthly_panel.csv,mobile_banking_value_mom_pct,mobile_banking_value: month-over-month % change,percent,derived,,month-over-month % change of mobile_banking_value
+analytical_monthly_panel.csv,mobile_banking_value_yoy_pct,mobile_banking_value: year-over-year % change,percent,derived,,year-over-year % change of mobile_banking_value
+analytical_monthly_panel.csv,mobile_banking_value_roll3,mobile_banking_value: 3-month rolling mean,as base,derived,,3-month rolling mean of mobile_banking_value
+analytical_monthly_panel.csv,cards_total_mom_pct,cards_total: month-over-month % change,percent,derived,,month-over-month % change of cards_total
+analytical_monthly_panel.csv,cards_total_yoy_pct,cards_total: year-over-year % change,percent,derived,,year-over-year % change of cards_total
+analytical_monthly_panel.csv,cards_total_roll3,cards_total: 3-month rolling mean,as base,derived,,3-month rolling mean of cards_total
+annual_summary.csv,year,Year,year,source,SSC Table 2.64,
+annual_summary.csv,txn_all_count,All card transactions - number,thousand transactions,source,CBAR Table 4.5,
+annual_summary.csv,txn_all_value,All card transactions - value,million AZN,source,CBAR Table 4.5,
+annual_summary.csv,dom_cash_atm_count,Domestic cash withdrawals via ATM - number,thousand transactions,source,CBAR Table 4.5,
+annual_summary.csv,dom_cash_atm_value,Domestic cash withdrawals via ATM - value,million AZN,source,CBAR Table 4.5,
+annual_summary.csv,dom_cash_pos_count,Domestic cash withdrawals via POS - number,thousand transactions,source,CBAR Table 4.5,
+annual_summary.csv,dom_cash_pos_value,Domestic cash withdrawals via POS - value,million AZN,source,CBAR Table 4.5,
+annual_summary.csv,dom_noncash_atm_count,Domestic non-cash payments via ATM - number,thousand transactions,source,CBAR Table 4.5,
+annual_summary.csv,dom_noncash_atm_value,Domestic non-cash payments via ATM - value,million AZN,source,CBAR Table 4.5,
+annual_summary.csv,dom_noncash_pos_count,Domestic non-cash payments via POS - number,thousand transactions,source,CBAR Table 4.5,
+annual_summary.csv,dom_noncash_pos_value,Domestic non-cash payments via POS - value,million AZN,source,CBAR Table 4.5,
+annual_summary.csv,dom_noncash_pos_contactless_count,of which contactless POS - number,thousand transactions,source,CBAR Table 4.5,
+annual_summary.csv,dom_noncash_pos_contactless_value,of which contactless POS - value,million AZN,source,CBAR Table 4.5,
+annual_summary.csv,dom_noncash_online_count,"Domestic payments via websites, mobile apps and other e-networks - number",thousand transactions,source,CBAR Table 4.5,
+annual_summary.csv,dom_noncash_online_value,"Domestic payments via websites, mobile apps and other e-networks - value",million AZN,source,CBAR Table 4.5,
+annual_summary.csv,dom_ecom_goods_count,of which e-commerce payment for goods - number,thousand transactions,source,CBAR Table 4.5,
+annual_summary.csv,dom_ecom_goods_value,of which e-commerce payment for goods - value,million AZN,source,CBAR Table 4.5,
+annual_summary.csv,dom_ecom_services_count,of which e-commerce payment for works/services - number,thousand transactions,source,CBAR Table 4.5,
+annual_summary.csv,dom_ecom_services_value,of which e-commerce payment for works/services - value,million AZN,source,CBAR Table 4.5,
+annual_summary.csv,dom_card_to_card_count,of which transfers to another payment card - number,thousand transactions,source,CBAR Table 4.5,
+annual_summary.csv,dom_card_to_card_value,of which transfers to another payment card - value,million AZN,source,CBAR Table 4.5,
+annual_summary.csv,dom_noncash_selfservice_count,Domestic payments via self-service terminals - number,thousand transactions,source,CBAR Table 4.5,
+annual_summary.csv,dom_noncash_selfservice_value,Domestic payments via self-service terminals - value,million AZN,source,CBAR Table 4.5,
+annual_summary.csv,abroad_total_count,Transactions outside the country - number,thousand transactions,source,CBAR Table 4.5,
+annual_summary.csv,abroad_total_value,Transactions outside the country - value,million AZN,source,CBAR Table 4.5,
+annual_summary.csv,abroad_cash_count,Abroad cash withdrawals - number,thousand transactions,source,CBAR Table 4.5,
+annual_summary.csv,abroad_cash_value,Abroad cash withdrawals - value,million AZN,source,CBAR Table 4.5,
+annual_summary.csv,abroad_noncash_count,Abroad non-cash payments - number,thousand transactions,source,CBAR Table 4.5,
+annual_summary.csv,abroad_noncash_value,Abroad non-cash payments - value,million AZN,source,CBAR Table 4.5,
+annual_summary.csv,debit_txn_count,Debit card transactions - number,thousand transactions,source,CBAR Table 4.5,
+annual_summary.csv,debit_txn_value,Debit card transactions - value,million AZN,source,CBAR Table 4.5,
+annual_summary.csv,debit_dom_online_count,Debit cards: domestic online/e-network payments - number,thousand transactions,source,CBAR Table 4.5,
+annual_summary.csv,debit_dom_online_value,Debit cards: domestic online/e-network payments - value,million AZN,source,CBAR Table 4.5,
+annual_summary.csv,credit_txn_count,Credit card transactions - number,thousand transactions,source,CBAR Table 4.5,
+annual_summary.csv,credit_txn_value,Credit card transactions - value,million AZN,source,CBAR Table 4.5,
+annual_summary.csv,credit_dom_online_count,Credit cards: domestic online/e-network payments - number,thousand transactions,source,CBAR Table 4.5,
+annual_summary.csv,credit_dom_online_value,Credit cards: domestic online/e-network payments - value,million AZN,source,CBAR Table 4.5,
+annual_summary.csv,cards_total,"Number of payment cards, total (end of period)",thousand cards,source,CBAR Table 4.5,
+annual_summary.csv,cards_contactless,of which contactless cards,thousand cards,source,CBAR Table 4.5,
+annual_summary.csv,debit_cards_social,Debit cards - social,thousand cards,source,CBAR Table 4.5,
+annual_summary.csv,debit_cards_salary,Debit cards - salary,thousand cards,source,CBAR Table 4.5,
+annual_summary.csv,debit_cards_other,Debit cards - other,thousand cards,source,CBAR Table 4.5,
+annual_summary.csv,credit_cards,Credit cards,thousand cards,source,CBAR Table 4.5,
+annual_summary.csv,months_available,Number of monthly observations in the year,months,derived,,count of months
+annual_summary.csv,internet_banking_count,Internet banking operations - number,thousand transactions,source,CBAR Table 4.7,
+annual_summary.csv,internet_banking_value,Internet banking operations - value,million AZN,source,CBAR Table 4.7,
+annual_summary.csv,mobile_banking_count,Mobile banking operations - number,thousand transactions,source,CBAR Table 4.7,
+annual_summary.csv,mobile_banking_value,Mobile banking operations - value,million AZN,source,CBAR Table 4.7,
+annual_summary.csv,customers_total,Number of bank customers (end of period),persons,source,CBAR Table 4.7,
+annual_summary.csv,customers_individuals,Customers - individuals,persons,source,CBAR Table 4.7,
+annual_summary.csv,customers_entrepreneurs,of which individual entrepreneurs,persons,source,CBAR Table 4.7,
+annual_summary.csv,customers_legal_entities,Customers - legal entities,persons,source,CBAR Table 4.7,
+annual_summary.csv,accounts_total,Number of customer accounts (end of period),accounts,source,CBAR Table 4.7,
+annual_summary.csv,accounts_current,Current (transaction) accounts,accounts,source,CBAR Table 4.7,
+annual_summary.csv,accounts_credit,Credit accounts,accounts,source,CBAR Table 4.7,
+annual_summary.csv,accounts_deposit,Deposit accounts,accounts,source,CBAR Table 4.7,
+annual_summary.csv,current_acc_individuals,Current accounts - individuals,accounts,source,CBAR Table 4.7,
+annual_summary.csv,current_acc_entrepreneurs,Current accounts - individual entrepreneurs,accounts,source,CBAR Table 4.7,
+annual_summary.csv,current_acc_legal,Current accounts - legal entities,accounts,source,CBAR Table 4.7,
+annual_summary.csv,people_per_atm,Population per ATM,thousand persons,source,CBAR Table 4.6,
+annual_summary.csv,people_per_pos,Population per POS terminal,thousand persons,source,CBAR Table 4.6,
+annual_summary.csv,complete_year,Year has 12 monthly observations,boolean,derived,,months_available == 12
+annual_summary.csv,gdp_nominal_mln_azn,"GDP, current prices (World Bank NY.GDP.MKTP.CN)",million AZN,derived,,external
+annual_summary.csv,gdp_real_growth_pct,Real GDP growth (NY.GDP.MKTP.KD.ZG),percent,derived,,external
+annual_summary.csv,cpi_inflation_pct,"CPI inflation, annual average (FP.CPI.TOTL.ZG)",percent,derived,,external
+annual_summary.csv,population,"Population, total (SP.POP.TOTL)",persons,derived,,external
+annual_summary.csv,internet_users_pct,"Internet users, % of population (IT.NET.USER.ZS)",percent,derived,,external
+annual_summary.csv,card_cash_value,Domestic card cash withdrawals (ATM + POS),million AZN,derived,,dom_cash_atm_value + dom_cash_pos_value
+annual_summary.csv,card_noncash_value,Domestic non-cash card payments,million AZN,derived,,dom_noncash_atm + dom_noncash_pos + dom_noncash_online + dom_noncash_selfservice (values)
+annual_summary.csv,cashless_share_value_pct,Cashless share of domestic card value,percent,derived,,100 * card_noncash_value / (card_noncash_value + card_cash_value)
+annual_summary.csv,card_ecom_value,"Card e-commerce payments (goods + services, from 2022)",million AZN,derived,,dom_ecom_goods_value + dom_ecom_services_value
+annual_summary.csv,card_value_to_gdp_pct,"Card turnover relative to nominal GDP (intensity, not a share)",percent,derived,,100 * txn_all_value / gdp_nominal_mln_azn
+annual_summary.csv,noncash_value_to_gdp_pct,Non-cash card value relative to nominal GDP,percent,derived,,100 * card_noncash_value / gdp_nominal_mln_azn
+annual_summary.csv,ebanking_value,Internet + mobile banking value,million AZN,derived,,internet_banking_value + mobile_banking_value
+annual_summary.csv,cpi_index_2020,"CPI index, 2020 = 100 (annual average)",index,derived,,chained from FP.CPI.TOTL.ZG
+annual_summary.csv,card_noncash_value_real2020,Non-cash card value at 2020 prices,million AZN (2020),derived,,card_noncash_value / cpi_index_2020 * 100
+annual_summary.csv,txn_all_value_real2020,Card turnover at 2020 prices,million AZN (2020),derived,,txn_all_value / cpi_index_2020 * 100
+annual_summary.csv,txn_all_value_yoy_pct,txn_all_value: year-over-year % change,percent,derived,,year-over-year % change of txn_all_value
+annual_summary.csv,card_noncash_value_yoy_pct,card_noncash_value: year-over-year % change,percent,derived,,year-over-year % change of card_noncash_value
+annual_summary.csv,card_cash_value_yoy_pct,card_cash_value: year-over-year % change,percent,derived,,year-over-year % change of card_cash_value
+annual_summary.csv,card_ecom_value_yoy_pct,card_ecom_value: year-over-year % change,percent,derived,,year-over-year % change of card_ecom_value
+annual_summary.csv,card_noncash_value_real2020_yoy_pct,card_noncash_value_real2020: year-over-year % change,percent,derived,,year-over-year % change of card_noncash_value_real2020
+annual_summary.csv,mobile_banking_value_yoy_pct,mobile_banking_value: year-over-year % change,percent,derived,,year-over-year % change of mobile_banking_value
+annual_summary.csv,cards_total_yoy_pct,cards_total: year-over-year % change,percent,derived,,year-over-year % change of cards_total
+annual_summary.csv,customers_total_yoy_pct,customers_total: year-over-year % change,percent,derived,,year-over-year % change of customers_total
+benchmark_latest.csv,country,country,,key/other,,
+benchmark_latest.csv,iso3,iso3,,key/other,,
+benchmark_latest.csv,FX.OWN.TOTL.ZS,FX.OWN.TOTL.ZS,,key/other,,
+benchmark_latest.csv,IT.NET.USER.ZS,IT.NET.USER.ZS,,key/other,,
+benchmark_latest.csv,fin2.t.d,fin2.t.d,,key/other,,
+dim_date.csv,date,date,,key/other,,
+dim_date.csv,date_key,date key,,key/other,,
+dim_date.csv,year,Year,year,source,SSC Table 2.64,
+dim_date.csv,quarter,quarter,,key/other,,
+dim_date.csv,month,month,,key/other,,
+dim_date.csv,month_name,month name,,key/other,,
+dim_date.csv,year_month,year month,,key/other,,
+dim_date.csv,is_q4,is q4,,key/other,,
+dim_indicator.csv,indicator_code,indicator code,,key/other,,
+dim_indicator.csv,indicator_name,indicator name,,key/other,,
+dim_indicator.csv,indicator_name_az,indicator name az,,key/other,,
+dim_indicator.csv,dataset_code,dataset code,,key/other,,
+dim_indicator.csv,source_table,source table,,key/other,,
+dim_indicator.csv,unit,unit,,key/other,,
+dim_indicator.csv,measure_type,measure type,,key/other,,
+dim_indicator.csv,category,category,,key/other,,
+ecommerce_annual.csv,year,Year,year,source,SSC Table 2.64,
+ecommerce_annual.csv,eretail_turnover,Electronic retail trade turnover,thousand AZN,source,SSC Table 2.64,
+ecommerce_annual.csv,eretail_volume_index,Physical volume index vs previous year,percent (prev. year = 100),source,SSC Table 2.64,
+ecommerce_annual.csv,eretail_share_of_retail,Share in total retail trade turnover,percent,source,SSC Table 2.64,
+ecommerce_annual.csv,gdp_nominal_mln_azn,"GDP, current prices (World Bank NY.GDP.MKTP.CN)",million AZN,derived,,external
+ecommerce_annual.csv,gdp_real_growth_pct,Real GDP growth (NY.GDP.MKTP.KD.ZG),percent,derived,,external
+ecommerce_annual.csv,cpi_inflation_pct,"CPI inflation, annual average (FP.CPI.TOTL.ZG)",percent,derived,,external
+ecommerce_annual.csv,population,"Population, total (SP.POP.TOTL)",persons,derived,,external
+ecommerce_annual.csv,internet_users_pct,"Internet users, % of population (IT.NET.USER.ZS)",percent,derived,,external
+ecommerce_annual.csv,retail_turnover_derived_mln,"Total retail trade turnover, DERIVED ESTIMATE",million AZN,derived,,eretail_turnover / 1000 / (eretail_share_of_retail / 100)
+ecommerce_annual.csv,retail_derivation_rel_error_pct,Max relative error of derived retail turnover from share rounding,percent,derived,,100 * 0.005 / eretail_share_of_retail
+ecommerce_annual.csv,eretail_turnover_mln,Electronic retail trade turnover,million AZN,derived,,eretail_turnover / 1000
+ecommerce_annual.csv,eretail_nominal_growth_pct,E-retail nominal growth,percent,derived,,pct change of eretail_turnover
+ecommerce_annual.csv,eretail_real_growth_pct,E-retail real growth,percent,derived,,eretail_volume_index - 100
+ecommerce_annual.csv,implied_eretail_deflator_pct,Implied e-retail price change,percent,derived,,(1+nominal)/(volume index/100) - 1
+ecommerce_annual.csv,eretail_per_capita_azn,E-retail turnover per person,AZN,derived,,eretail_turnover * 1000 / population
+ecommerce_annual.csv,eretail_to_gdp_pct,E-retail turnover relative to GDP,percent,derived,,100 * eretail_turnover_mln / gdp_nominal_mln_azn
+ecommerce_annual.csv,card_ecom_value,"Card e-commerce payments (goods + services, from 2022)",million AZN,derived,,dom_ecom_goods_value + dom_ecom_services_value
+ecommerce_annual.csv,dom_ecom_goods_value,of which e-commerce payment for goods - value,million AZN,source,CBAR Table 4.5,
+ecommerce_annual.csv,dom_ecom_services_value,of which e-commerce payment for works/services - value,million AZN,source,CBAR Table 4.5,
+ecommerce_annual.csv,card_ecom_goods_to_eretail_ratio,Card e-com goods / official e-retail,ratio,derived,,dom_ecom_goods_value / eretail_turnover_mln
+fact_monthly_indicator.csv,date,date,,key/other,,
+fact_monthly_indicator.csv,indicator_code,indicator code,,key/other,,
+fact_monthly_indicator.csv,value,value,,key/other,,
+forecast_backtest.csv,date,date,,key/other,,
+forecast_backtest.csv,actual,actual,,key/other,,
+forecast_backtest.csv,Seasonal naive,Seasonal naive,,key/other,,
+forecast_backtest.csv,Seasonal naive x growth,Seasonal naive x growth,,key/other,,
+forecast_backtest.csv,"Holt-Winters (log, damped)","Holt-Winters (log, damped)",,key/other,,
+forecast_backtest.csv,"SARIMA(1,1,1)(0,1,1)12 (log)","SARIMA(1,1,1)(0,1,1)12 (log)",,key/other,,
+forecast_card_turnover.csv,date,date,,key/other,,
+forecast_card_turnover.csv,forecast,forecast,,key/other,,
+forecast_card_turnover.csv,lo80,lo80,,key/other,,
+forecast_card_turnover.csv,hi80,hi80,,key/other,,
+forecast_card_turnover.csv,lo95,lo95,,key/other,,
+forecast_card_turnover.csv,hi95,hi95,,key/other,,
+forecast_model_comparison.csv,model,model,,key/other,,
+forecast_model_comparison.csv,MAE,MAE,,key/other,,
+forecast_model_comparison.csv,RMSE,RMSE,,key/other,,
+forecast_model_comparison.csv,MAPE_pct,MAPE pct,,key/other,,
+growth_correlation.csv,Unnamed: 0,Unnamed: 0,,key/other,,
+growth_correlation.csv,Cash withdrawals,Cash withdrawals,,key/other,,
+growth_correlation.csv,POS payments,POS payments,,key/other,,
+growth_correlation.csv,Card e-commerce,Card e-commerce,,key/other,,
+growth_correlation.csv,Card-to-card P2P,Card-to-card P2P,,key/other,,
+growth_correlation.csv,Mobile banking,Mobile banking,,key/other,,
+growth_correlation.csv,Card base,Card base,,key/other,,
+statistical_tests.csv,test_id,test id,,key/other,,
+statistical_tests.csv,objective,objective,,key/other,,
+statistical_tests.csv,h0,h0,,key/other,,
+statistical_tests.csv,h1,h1,,key/other,,
+statistical_tests.csv,n,n,,key/other,,
+statistical_tests.csv,alpha,alpha,,key/other,,
+statistical_tests.csv,method,method,,key/other,,
+statistical_tests.csv,assumptions,assumptions,,key/other,,
+statistical_tests.csv,statistic,statistic,,key/other,,
+statistical_tests.csv,p_value,p value,,key/other,,
+statistical_tests.csv,p_value_secondary,p value secondary,,key/other,,
+statistical_tests.csv,ci,ci,,key/other,,
+statistical_tests.csv,effect_size,effect size,,key/other,,
+statistical_tests.csv,decision,decision,,key/other,,
+statistical_tests.csv,interpretation,interpretation,,key/other,,
+statistical_tests.csv,limitations,limitations,,key/other,,
+ytd_comparison.csv,indicator,indicator,,key/other,,
+ytd_comparison.csv,prior_ytd,prior ytd,,key/other,,
+ytd_comparison.csv,current_ytd,current ytd,,key/other,,
+ytd_comparison.csv,yoy_pct,yoy pct,,key/other,,

@@ -1,0 +1,34 @@
+timestamp,dataset,step,detail,rows_affected
+2026-12-09T16:29:25,card_txn,read,Read 241 worksheet rows from cbar_payment_card_transactions.xlsx (CBAR Table 4.5),241
+2026-12-09T16:29:25,card_txn,parse,Extracted monthly rows; year-header rows identified and excluded (annual values re-derived later),202
+2026-12-09T16:29:25,card_txn,exclude_annual_rows,Annual summary rows excluded from the monthly series,18
+2026-12-09T16:29:25,card_txn,duplicates,Duplicate month keys found and removed: 0,0
+2026-12-09T16:29:25,card_txn,continuity,Monthly range 2010-01 to 2026-10; missing months: 0,0
+2026-12-09T16:29:25,terminals,read,Read 232 worksheet rows from cbar_payment_cards_terminals.xlsx (CBAR Table 4.6),232
+2026-12-09T16:29:25,terminals,parse,Extracted monthly rows; year-header rows identified and excluded (annual values re-derived later),202
+2026-12-09T16:29:25,terminals,exclude_annual_rows,Annual summary rows excluded from the monthly series,16
+2026-12-09T16:29:25,terminals,duplicates,Duplicate month keys found and removed: 0,0
+2026-12-09T16:29:25,terminals,continuity,Monthly range 2010-01 to 2026-10; missing months: 0,0
+2026-12-09T16:29:25,accounts,read,Read 237 worksheet rows from cbar_bank_accounts_ebanking.xlsx (CBAR Table 4.7),237
+2026-12-09T16:29:25,accounts,parse,Extracted monthly rows; year-header rows identified and excluded (annual values re-derived later),203
+2026-12-09T16:29:25,accounts,exclude_annual_rows,Annual summary rows excluded from the monthly series,17
+2026-12-09T16:29:25,accounts,footnote_flag,Rows marked with '*' in source (footnote): 2025-04,1
+2026-12-09T16:29:25,accounts,duplicates,Duplicate month keys found and removed: 0,0
+2026-12-09T16:29:25,accounts,continuity,Monthly range 2009-12 to 2026-10; missing months: 0,0
+2026-12-09T16:29:25,emoney,read,Read 35 worksheet rows from cbar_electronic_money.xlsx (CBAR Table 4.12),35
+2026-12-09T16:29:25,emoney,parse,Extracted monthly rows; year-header rows identified and excluded (annual values re-derived later),10
+2026-12-09T16:29:25,emoney,exclude_annual_rows,Annual summary rows excluded from the monthly series,0
+2026-12-09T16:29:25,emoney,duplicates,Duplicate month keys found and removed: 0,0
+2026-12-09T16:29:25,emoney,continuity,Monthly range 2026-01 to 2026-10; missing months: 0,0
+2026-12-09T16:29:25,accounts,structural_missing,"E-banking fields before 2022 are not collected (non-null cells found: 0); kept as NULL, never zero-filled",
+2026-12-09T16:29:25,card_txn,series_start,dom_ecom_goods_value first reported in monthly data 2022-01; earlier months left NULL (structurally missing),
+2026-12-09T16:29:25,card_txn,series_start,dom_noncash_selfservice_value first reported in monthly data 2020-06; earlier months left NULL (structurally missing),
+2026-12-09T16:29:25,card_txn,series_start,dom_noncash_online_value first reported in monthly data 2016-01; earlier months left NULL (structurally missing),
+2026-12-09T16:29:25,card_txn,series_start,cards_contactless first reported in monthly data 2016-01; earlier months left NULL (structurally missing),
+2026-12-09T16:29:25,eretail,read,Read 17 rows x 5 cols from stat_002_64_electronic_retail_trade.xls with xlrd (legacy .xls),17
+2026-12-09T16:29:25,eretail,parse,Extracted annual observations 2013-2025,13
+2026-12-09T16:29:25,card_txn,write,Wrote data/clean/card_transactions_monthly.csv,202
+2026-12-09T16:29:25,terminals,write,Wrote data/clean/cards_terminals_ratios_monthly.csv,202
+2026-12-09T16:29:25,accounts,write,Wrote data/clean/bank_accounts_ebanking_monthly.csv,203
+2026-12-09T16:29:25,emoney,write,Wrote data/clean/electronic_money_monthly.csv,10
+2026-12-09T16:29:25,eretail,write,Wrote data/clean/electronic_retail_trade_annual.csv,13
